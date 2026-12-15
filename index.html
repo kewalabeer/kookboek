@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1c2b4b">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Ons kookboek</title>
+<meta name="claude:search" content="Een kinderkookboek voor een liggende telefoon. Kies een recept in het menu en loop schermvullend stap voor stap door het recept met grote knoppen links en rechts, zonder scrollen. Elke stap laat zien of je hem zelf kunt doen of samen met een volwassene, en er zit een kookwekker in. Lijkt op receptkaartjes of een stappenplan.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+@font-face{font-family:"Baloo 2";font-weight:500;font-display:swap;src:url(fonts/baloo-2-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:700;font-display:swap;src:url(fonts/baloo-2-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-800-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#1c2b4b;--bg2:#26395f;--line:#34497a;--ink:#fbf5e9;--soft:#c9d3e6;--pear:#c3dd5e;--apri:#f6a945;--hot:#ff7a5c;--card:#fbf5e9;--cink:#1c2b4b}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{font-size:clamp(13px,5.2dvh,26px)}
+html,body{height:100%;overflow:hidden}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.35 "Baloo 2",ui-rounded,"Segoe UI",Roboto,system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+button{font:inherit;color:inherit;border:0;cursor:pointer;background:none}
+button:focus-visible{outline:3px solid var(--apri);outline-offset:2px}
+.view{position:fixed;inset:0;display:none;padding:max(8px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+.view.on{display:grid}
+svg{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+#menu{grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:2.5vw;background:radial-gradient(90% 120% at 0% 0%,#2f4777 0%,var(--bg) 65%)}
+.mleft{display:flex;flex-direction:column;justify-content:center;gap:.5rem;padding-left:2vw}
+.mleft svg{width:22dvh;height:22dvh}
+.mleft h1{font-size:2.3rem;line-height:1;margin:0;font-weight:800}
+.mleft p{margin:0;color:var(--soft);font-size:.9rem}
+.installed .chip{display:none}
+.chip{align-self:flex-start;background:var(--pear);color:#1f2c00;font-weight:800;border-radius:99px;padding:.3rem 1.1rem;min-height:44px;font-size:.85rem;margin-top:.4rem}
+.mright{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:.5rem;padding:2dvh 1vw 2dvh 0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:.7rem}
+.rcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:.6rem;align-items:center;text-align:left;background:var(--card);color:var(--cink);border-radius:1.1rem;padding:.6rem;box-shadow:0 .3rem 0 #0f1a30;overflow:hidden}
+.rcard:active{transform:translateY(3px);box-shadow:0 1px 0 #0f1a30}
+.rcard svg{width:20dvh;height:20dvh}
+.rcard h2{margin:0;font-size:1.05rem;line-height:1.05}
+.rcard span{display:block;font-size:.68rem;color:#4b5a78;margin-top:.2rem}
+.rcard.empty{background:transparent;border:2px dashed var(--line);box-shadow:none;color:var(--soft);display:grid;place-items:center;text-align:center;font-size:.75rem}
+.pager{display:flex;gap:.6rem;justify-content:flex-end;align-items:center;color:var(--soft);font-size:.75rem}
+.pager button{min-width:44px;min-height:44px;border-radius:14px;background:var(--bg2);font-weight:800}
+.pager[hidden]{display:none}
+</style>
+<section id="menu" class="view on" aria-label="Menu">
+  <div class="mleft">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#26395f"/><path d="M22 58h56l-6 22H28z" fill="#fbf5e9"/><path d="M30 58c0-14 9-22 20-22s20 8 20 22" fill="none" stroke="#fbf5e9" stroke-width="6"/><circle cx="50" cy="30" r="9" fill="#f6a945"/><path d="M36 66h28" stroke="#c3dd5e" stroke-width="5" stroke-linecap="round"/></svg>
+    <h1>Ons kookboek</h1>
+    <p>Kies een recept. Je kookt zelf, stap voor stap.</p>
+    <button class="chip" id="fs">Volledig scherm</button>
+  </div>
+  <div class="mright">
+    <div class="cards" id="cards"></div>
+    <div class="pager" id="pager"><button id="pp" aria-label="Vorige recepten">‹</button><span id="pn"></span><button id="pnx" aria-label="Volgende recepten">›</button></div>
+  </div>
+</section>
+
+<style>
+#step{grid-template-columns:clamp(64px,11vw,110px) minmax(0,1fr) clamp(88px,15vw,150px);gap:1.6vw;background:var(--bg)}
+.side{border-radius:1.2rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;font-weight:800;font-size:.8rem}
+.side svg{width:2.2rem;height:2.2rem}
+#prev{background:var(--bg2)}
+#next{background:var(--pear);color:#1f2c00;box-shadow:0 .3rem 0 #7f9530}
+#next:active{transform:translateY(3px);box-shadow:0 0 0 #7f9530}
+#next.end{background:var(--apri);box-shadow:0 .3rem 0 #9a5d10;color:#2a1700}
+.side:disabled{opacity:.25}
+.mid{display:grid;grid-template-rows:auto auto minmax(0,1fr);gap:.35rem;min-height:0}
+.bar{display:flex;align-items:center;gap:.5rem}
+.ibtn{width:44px;height:44px;border-radius:14px;background:var(--bg2);display:grid;place-items:center;flex:none}
+.ibtn svg{width:24px;height:24px}
+.deel{flex:1;font-size:.8rem;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.1}
+.deel b{color:var(--ink)}
+.dots{display:flex;gap:3px}
+.dots i{flex:1;height:6px;border-radius:6px;background:var(--line)}
+.dots i.done{background:var(--pear)}.dots i.now{background:var(--apri)}
+.card{display:grid;grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:1.4vw;min-height:0;animation:in .25s ease-out}
+@keyframes in{from{opacity:0;transform:translateX(12px)}}
+.card.back{animation-name:inb}
+@keyframes inb{from{opacity:0;transform:translateX(-12px)}}
+.pic{background:var(--bg2);border-radius:1.2rem;display:grid;place-items:center;position:relative;min-height:0;overflow:hidden}
+.pic svg{width:82%;height:82%;max-height:100%}
+.num{position:absolute;left:.6rem;top:.25rem;font-weight:800;font-size:.75rem;color:var(--soft)}
+.txt{display:flex;flex-direction:column;justify-content:center;min-height:0;overflow:hidden;font-size:calc(var(--f,1) * 1rem)}
+.who{display:inline-flex;align-items:center;gap:.4em;align-self:flex-start;border-radius:99px;padding:.05em .8em .05em .2em;font-weight:700;font-size:.8em}
+.who b{width:1.5em;height:1.5em;border-radius:50%;display:grid;place-items:center}
+.who.zelf{background:#e5f3b4;color:#2f4200}.who.zelf b{background:var(--pear)}
+.who.samen{background:#ffe0c4;color:#7a3a00}.who.samen b{background:var(--apri)}
+.who.volw{background:#ffd3c8;color:#7a1d00}.who.volw b{background:var(--hot)}
+.txt h2{font-size:1.55em;line-height:1.02;margin:.25em 0 .2em;font-weight:800}
+.txt p{margin:0 0 .3em}
+.txt ul{margin:.1em 0 .2em;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1em}
+.txt li{padding:.12em 0 .12em 1.5em;position:relative;font-size:.9em;line-height:1.2;cursor:pointer}
+.txt li::before{content:"";position:absolute;left:0;top:.22em;width:1em;height:1em;border-radius:.3em;border:.15em solid var(--soft)}
+.txt li.ok::before{background:var(--pear);border-color:var(--pear)}
+.txt li.ok{color:var(--soft);text-decoration:line-through}
+.note{border-radius:.8em;padding:.25em .7em;font-size:.82em;margin-top:.25em;line-height:1.25}
+.tip{background:#2d4170}.tip strong{color:var(--apri)}
+.warn{background:#4a2630}.warn strong{color:var(--hot)}
+.tbtn{margin-top:.35em;background:var(--apri);color:#2a1700;font-weight:800;border-radius:.8em;padding:.15em .9em;min-height:44px;align-self:flex-start;display:flex;align-items:center;gap:.4em;box-shadow:0 .2em 0 #9a5d10;font-size:.95em}
+.tbtn svg{width:1.3em;height:1.3em}
+</style>
+<section id="step" class="view" aria-label="Recept">
+  <button class="side" id="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>Terug</button>
+  <div class="mid">
+    <div class="bar">
+      <button class="ibtn" id="home" aria-label="Naar het menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <div class="deel" id="deel"></div>
+      <button class="ibtn" id="clock" aria-label="Kookwekker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></button>
+    </div>
+    <div class="dots" id="dots"></div>
+    <div id="slot" style="display:grid;min-height:0"></div>
+  </div>
+  <button class="side" id="next"></button>
+</section>
+
+<style>
+#timer{background:rgba(12,20,38,.97);grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:3vw;z-index:5;padding-inline:5vw}
+#tlabel{font-size:.9rem;color:var(--soft);margin:0}
+#tnum{font-size:min(34dvh,17vw);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+#timer.ring #tnum{color:var(--apri);animation:pulse 1s infinite}
+@keyframes pulse{50%{transform:scale(1.05)}}
+.tgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.tgrid button{min-height:max(44px,15dvh);border-radius:1rem;background:var(--bg2);font-size:.85rem;font-weight:700}
+.tgrid .go{background:var(--pear);color:#1f2c00}
+</style>
+<section id="timer" class="view" aria-label="Kookwekker" role="dialog">
+  <div><p id="tlabel">Kookwekker</p><div id="tnum">00:00</div></div>
+  <div class="tgrid">
+    <button data-add="-60">− 1 min</button><button data-add="60">+ 1 min</button><button data-add="300">+ 5 min</button>
+    <button class="go" id="tgo">Start</button><button id="tstop">Stop</button><button id="tclose">Sluiten</button>
+  </div>
+</section>
+
+<style>
+#turn{position:fixed;inset:0;z-index:9;background:var(--bg);display:none;place-items:center;text-align:center;padding:24px;font-size:22px}
+#turn svg{width:120px;height:120px;margin:0 auto 12px;animation:rot 2.2s ease-in-out infinite}
+@keyframes rot{40%,100%{transform:rotate(-90deg)}}
+@media (orientation:portrait) and (max-width:600px){#turn{display:grid}}
+</style>
+<div id="turn"><div><svg viewBox="0 0 100 100"><rect x="30" y="10" width="40" height="80" rx="8" fill="none" stroke="#c3dd5e" stroke-width="6"/><circle cx="50" cy="80" r="4" fill="#c3dd5e"/></svg>Draai je telefoon<br>een kwartslag</div></div>
+
+<script>
+{
+/* ---------- Tekeningen ---------- */
+const C={b:'#1c2b4b',c:'#fbf5e9',s:'#c9d3e6',p:'#c3dd5e',pd:'#7f9530',a:'#f6a945',h:'#ff7a5c',d:'#e7b25e',k:'#8a5a2b'};
+const S=x=>`<svg viewBox="0 0 120 120">${x}</svg>`;
+const bowl=`<path d="M14 58h92c0 26-20 44-46 44S14 84 14 58z" fill="${C.c}"/><rect x="10" y="52" width="100" height="10" rx="5" fill="${C.s}"/>`;
+const P={
+book:S(`<rect x="18" y="20" width="84" height="80" rx="10" fill="${C.c}"/><path d="M60 22v76" stroke="${C.s}" stroke-width="4"/><path d="M28 40h22M28 52h22M70 40h22M70 52h16" stroke="${C.b}" stroke-width="5" stroke-linecap="round"/>`),
+hands:S(`<path d="M26 92V50c0-6 10-6 10 0v-12c0-6 10-6 10 0v-4c0-6 10-6 10 0v6c0-6 10-6 10 0v34" fill="none" stroke="${C.c}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><g fill="${C.p}"><circle cx="86" cy="28" r="4"/><circle cx="98" cy="40" r="3"/><circle cx="96" cy="22" r="3"/></g>`),
+list:S(`<rect x="24" y="14" width="72" height="94" rx="12" fill="${C.c}"/><rect x="44" y="8" width="32" height="14" rx="6" fill="${C.a}"/><g stroke="${C.b}" stroke-width="5" stroke-linecap="round"><path d="M40 44l5 5 9-10M62 45h20M40 68l5 5 9-10M62 69h20M42 92h12M62 93h20"/></g>`),
+flour:S(`${bowl}<path d="M30 54c6-18 54-18 60 0" fill="${C.c}"/><circle cx="48" cy="44" r="3" fill="${C.s}"/><circle cx="70" cy="40" r="3" fill="${C.s}"/><rect x="72" y="8" width="30" height="34" rx="6" fill="${C.a}" transform="rotate(30 87 25)"/>`),
+butter:S(`<rect x="12" y="84" width="96" height="14" rx="5" fill="${C.k}"/><g fill="#ffe58a" stroke="${C.d}" stroke-width="2"><rect x="20" y="58" width="22" height="22" rx="4"/><rect x="48" y="58" width="22" height="22" rx="4"/><rect x="34" y="34" width="22" height="22" rx="4"/></g><path d="M80 30l24 50" stroke="${C.s}" stroke-width="7" stroke-linecap="round"/>`),
+egg:S(`<path d="M50 20c16 0 28 26 28 44S66 92 50 92 22 82 22 64 34 20 50 20z" fill="${C.c}"/><path d="M62 76h40c0 14-9 22-20 22s-20-8-20-22z" fill="${C.s}"/><circle cx="82" cy="82" r="7" fill="${C.a}"/>`),
+ball:S(`${bowl}<circle cx="60" cy="48" r="24" fill="${C.d}"/><path d="M46 42c6-4 14-4 20 2" stroke="${C.k}" stroke-width="3" fill="none" stroke-linecap="round"/>`),
+fridge:S(`<rect x="28" y="8" width="64" height="104" rx="10" fill="${C.c}"/><path d="M28 46h64" stroke="${C.s}" stroke-width="4"/><path d="M80 22v14M80 58v20" stroke="${C.b}" stroke-width="6" stroke-linecap="round"/><g stroke="${C.s}" stroke-width="3" stroke-linecap="round"><path d="M10 30h10M6 42h10"/></g>`),
+oven:S(`<rect x="14" y="14" width="92" height="92" rx="12" fill="${C.c}"/><rect x="14" y="14" width="92" height="20" rx="10" fill="${C.s}"/><circle cx="32" cy="24" r="5" fill="${C.b}"/><circle cx="50" cy="24" r="5" fill="${C.b}"/><rect x="26" y="44" width="68" height="50" rx="8" fill="${C.b}"/><rect x="32" y="50" width="56" height="38" rx="5" fill="${C.h}" opacity=".55"/>`),
+heat:S(`<rect x="14" y="14" width="92" height="92" rx="12" fill="${C.c}"/><rect x="26" y="44" width="68" height="50" rx="8" fill="${C.b}"/><text x="60" y="78" text-anchor="middle" font-size="24" font-weight="800" fill="${C.a}" font-family="sans-serif">175°</text><circle cx="32" cy="26" r="6" fill="${C.h}"/><circle cx="52" cy="26" r="6" fill="${C.b}"/>`),
+mixer:S(`${bowl}<path d="M30 54c8-8 52-8 60 0" fill="#fff3c4"/><rect x="58" y="6" width="46" height="24" rx="10" fill="${C.a}" transform="rotate(20 81 18)"/><path d="M66 32l-6 22M76 34l-4 20" stroke="${C.s}" stroke-width="4" stroke-linecap="round"/>`),
+spoon:S(`${bowl}<path d="M30 54c8-8 52-8 60 0" fill="${C.d}"/><path d="M92 10L62 52" stroke="${C.k}" stroke-width="7" stroke-linecap="round"/><ellipse cx="60" cy="54" rx="7" ry="10" fill="${C.k}" transform="rotate(35 60 54)"/>`),
+tin:S(`<ellipse cx="60" cy="74" rx="48" ry="18" fill="${C.s}"/><ellipse cx="60" cy="66" rx="48" ry="18" fill="${C.c}"/><ellipse cx="60" cy="66" rx="38" ry="12" fill="#e9eef8"/><rect x="74" y="28" width="22" height="16" rx="4" fill="#ffe58a" transform="rotate(-20 85 36)"/>`),
+press:S(`<ellipse cx="60" cy="72" rx="48" ry="18" fill="${C.s}"/><ellipse cx="60" cy="66" rx="48" ry="18" fill="${C.d}"/><ellipse cx="60" cy="64" rx="38" ry="12" fill="#f0c77a"/><path d="M48 60V30c0-5 8-5 8 0v-4c0-5 8-5 8 0v4c0-5 8-5 8 0v26" fill="none" stroke="${C.c}" stroke-width="6" stroke-linecap="round"/>`),
+fork:S(`<ellipse cx="60" cy="74" rx="48" ry="18" fill="${C.s}"/><ellipse cx="60" cy="68" rx="46" ry="16" fill="#f0c77a"/><g fill="${C.k}"><circle cx="36" cy="68" r="2.5"/><circle cx="48" cy="74" r="2.5"/><circle cx="62" cy="66" r="2.5"/><circle cx="76" cy="72" r="2.5"/><circle cx="86" cy="64" r="2.5"/></g><path d="M96 8L70 54M64 48l10 6M68 42l10 6" stroke="${C.c}" stroke-width="5" stroke-linecap="round"/>`),
+pear:S(`<path d="M60 26c10 0 12 14 12 22 12 8 20 20 20 34 0 16-14 26-32 26S28 98 28 82c0-14 8-26 20-34 0-8 2-22 12-22z" fill="${C.p}" stroke="${C.pd}" stroke-width="3"/><path d="M60 26c0-8 2-12 6-16" stroke="${C.k}" stroke-width="4" stroke-linecap="round"/><path d="M66 14c8-4 16 0 18 4-8 4-14 2-18-4z" fill="${C.p}"/>`),
+slice:S(`<rect x="10" y="74" width="100" height="16" rx="6" fill="${C.k}"/><g fill="#eef6c8" stroke="${C.pd}" stroke-width="2"><path d="M20 72c2-20 10-34 14-34s8 14 8 34z"/><path d="M44 72c2-20 10-34 14-34s8 14 8 34z"/><path d="M68 72c2-20 10-34 14-34s8 14 8 34z"/></g><path d="M100 14L86 60" stroke="${C.s}" stroke-width="6" stroke-linecap="round"/>`),
+fill:S(`<ellipse cx="60" cy="74" rx="48" ry="18" fill="${C.s}"/><ellipse cx="60" cy="68" rx="46" ry="16" fill="${C.d}"/><ellipse cx="60" cy="66" rx="38" ry="12" fill="#f6dc9a"/><path d="M90 16L68 58" stroke="${C.s}" stroke-width="6" stroke-linecap="round"/><rect x="60" y="54" width="16" height="10" rx="3" fill="${C.s}" transform="rotate(-60 68 59)"/>`),
+flower:S(`<ellipse cx="60" cy="66" rx="50" ry="40" fill="${C.d}"/><ellipse cx="60" cy="64" rx="42" ry="33" fill="#f6dc9a"/><g fill="#eef6c8" stroke="${C.pd}" stroke-width="2">${[0,45,90,135,180,225,270,315].map(r=>`<path d="M60 64c-4-8-4-20 0-26 4 6 4 18 0 26z" transform="rotate(${r} 60 64)"/>`).join('')}</g><circle cx="60" cy="64" r="5" fill="${C.a}"/>`),
+almond:S(`<ellipse cx="60" cy="66" rx="50" ry="40" fill="${C.d}"/><ellipse cx="60" cy="64" rx="42" ry="33" fill="#f6dc9a"/><g fill="${C.c}" stroke="${C.d}" stroke-width="1.5">${[[40,52],[62,44],[78,60],[50,74],[70,80],[36,66],[84,74],[58,60]].map(([x,y],i)=>`<ellipse cx="${x}" cy="${y}" rx="6" ry="3.5" transform="rotate(${i*40} ${x} ${y})"/>`).join('')}</g>`),
+mitt:S(`<path d="M38 104V54c0-18 10-34 26-34s26 14 26 30v54z" fill="${C.h}"/><path d="M38 66c-12-2-20-12-16-22 6-4 14 2 16 10z" fill="${C.h}"/><rect x="34" y="96" width="60" height="14" rx="6" fill="${C.c}"/>`),
+clock:S(`<circle cx="60" cy="66" r="42" fill="${C.c}"/><circle cx="60" cy="66" r="34" fill="${C.b}"/><path d="M60 66V42M60 66l16 10" stroke="${C.p}" stroke-width="7" stroke-linecap="round"/><rect x="50" y="12" width="20" height="12" rx="4" fill="${C.a}"/>`),
+look:S(`<ellipse cx="60" cy="74" rx="46" ry="16" fill="${C.k}"/><ellipse cx="60" cy="68" rx="46" ry="16" fill="#d79a3f"/><path d="M86 18l-26 50" stroke="${C.c}" stroke-width="5" stroke-linecap="round"/><circle cx="86" cy="18" r="5" fill="${C.a}"/>`),
+out:S(`<rect x="16" y="80" width="88" height="10" rx="5" fill="${C.s}"/><path d="M24 80v18M96 80v18" stroke="${C.s}" stroke-width="6" stroke-linecap="round"/><ellipse cx="60" cy="72" rx="34" ry="10" fill="${C.k}"/><ellipse cx="60" cy="66" rx="34" ry="10" fill="#d79a3f"/><path d="M44 46c0-8 6-8 6-16M60 46c0-8 6-8 6-16M76 46c0-8 6-8 6-16" stroke="${C.h}" stroke-width="4" fill="none" stroke-linecap="round"/>`),
+cool:S(`<rect x="16" y="84" width="88" height="8" rx="4" fill="${C.s}"/><ellipse cx="60" cy="78" rx="34" ry="10" fill="${C.k}"/><ellipse cx="60" cy="72" rx="34" ry="10" fill="#d79a3f"/><g stroke="${C.c}" stroke-width="4" stroke-linecap="round"><path d="M60 14v34M45 23l30 16M45 39l30-16"/></g>`),
+jam:S(`<rect x="30" y="34" width="60" height="70" rx="14" fill="${C.a}"/><rect x="26" y="22" width="68" height="18" rx="6" fill="${C.c}"/><rect x="40" y="56" width="40" height="28" rx="6" fill="${C.c}"/><circle cx="60" cy="70" r="8" fill="${C.a}"/>`),
+brush:S(`<ellipse cx="54" cy="84" rx="44" ry="14" fill="#d79a3f"/><g fill="${C.a}" opacity=".9"><path d="M30 80c4-10 14-10 16 0-4 6-12 6-16 0z"/><path d="M52 76c4-10 14-10 16 0-4 6-12 6-16 0z"/></g><path d="M100 14L66 62" stroke="${C.c}" stroke-width="8" stroke-linecap="round"/><path d="M68 58l-10 14 6 4 10-14z" fill="${C.a}"/>`),
+sugar:S(`<ellipse cx="60" cy="96" rx="44" ry="12" fill="#d79a3f"/><ellipse cx="60" cy="96" rx="30" ry="7" fill="${C.a}"/><path d="M34 30a26 18 0 0 0 52 0z" fill="${C.s}"/><path d="M86 30h22" stroke="${C.s}" stroke-width="6" stroke-linecap="round"/><g fill="${C.c}"><circle cx="26" cy="86" r="3"/><circle cx="44" cy="64" r="3"/><circle cx="76" cy="66" r="3"/><circle cx="94" cy="84" r="3"/></g>`),
+pie:S(`<ellipse cx="60" cy="78" rx="50" ry="18" fill="${C.k}"/><ellipse cx="60" cy="70" rx="50" ry="18" fill="${C.d}"/><ellipse cx="60" cy="68" rx="40" ry="13" fill="#f2cf7d"/><g fill="${C.p}" stroke="${C.pd}" stroke-width="2"><path d="M40 66c4-10 14-10 16 0-4 6-12 6-16 0z"/><path d="M62 62c4-10 14-10 16 0-4 6-12 6-16 0z"/><path d="M50 74c4-10 14-10 16 0-4 6-12 6-16 0z"/></g>`),
+star:S(`<path d="M60 10l14 30 32 4-24 22 7 32-29-16-29 16 7-32-24-22 32-4z" fill="${C.a}"/><path d="M48 60l9 9 17-19" stroke="${C.b}" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`)
+};
+
+/* ---------- Recepten ----------
+   De recepten staan in recepten.json. Zie RECEPT-FORMAT.md. */
+let RECIPES=[];
+
+/* ---------- App ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const WHO={zelf:['✓','Dit kun je zelf'],samen:['2','Samen met een volwassene'],volw:['!','Dit doet een volwassene']};
+const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
+const CLK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>';
+let R=null,cur=0,wake=null,page=0;const PER=4;
+
+function menu(){
+ const pages=Math.max(1,Math.ceil(RECIPES.length/PER));page=Math.min(page,pages-1);
+ const list=RECIPES.slice(page*PER,page*PER+PER);
+ let h=list.map((r,k)=>`<button class="rcard" data-i="${page*PER+k}">${P[r.pic]||P.star}<div><h2>${esc(r.naam)}</h2><span>${esc(r.sub)}</span><span>${r.stappen.length} stappen</span></div></button>`).join('');
+ if(list.length<PER)h+=`<div class="rcard empty">Hier komt je volgende recept</div>`;
+ $('#cards').innerHTML=h;
+ $('#pager').hidden=pages<2;$('#pn').textContent=(page+1)+' / '+pages;
+}
+function load(){
+ return fetch('recepten.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  const list=Array.isArray(d.recepten)?d.recepten.filter(r=>r&&r.id&&r.naam&&Array.isArray(r.stappen)&&r.stappen.length):[];
+  const same=JSON.stringify(list)===JSON.stringify(RECIPES);RECIPES=list;if(!same&&!R)menu();if(!R)fromHash();
+ }).catch(()=>{if(!RECIPES.length)$('#cards').innerHTML='<div class="rcard empty">De recepten konden niet laden. Zet wifi aan en open de app opnieuw.</div>'});
+}
+$('#cards').innerHTML='<div class="rcard empty">Recepten laden…</div>';
+load();
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')load()});
+$('#cards').addEventListener('click',e=>{const b=e.target.closest('.rcard[data-i]');if(b)open(+b.dataset.i)});
+$('#pp').onclick=()=>{if(page>0){page--;menu()}};
+$('#pnx').onclick=()=>{page++;menu()};
+
+function view(id){['menu','step'].forEach(v=>$('#'+v).classList.toggle('on',v===id))}
+function open(i){R=RECIPES[i];cur=0;$('#dots').innerHTML=R.stappen.map(()=>'<i></i>').join('');view('step');render(1);location.hash=R.id;keepAwake()}
+function render(dir){
+ const st=R.stappen[cur],w=WHO[st.wie]||WHO.zelf,n=R.stappen.length;
+ $('#slot').innerHTML=`<div class="card${dir<0?' back':''}"><div class="pic"><span class="num">${cur+1}/${n}</span>${P[st.pic]||P.star}</div><div class="txt" id="txt">
+ <div class="who ${st.wie}"><b>${w[0]}</b>${w[1]}</div>
+ <h2>${esc(st.titel)}</h2>
+ ${st.tekst?`<p>${esc(st.tekst)}</p>`:''}
+ ${st.items?`<ul>${st.items.map(t=>`<li>${esc(t)}</li>`).join('')}</ul>`:''}
+ ${st.timer?`<button class="tbtn" data-min="${st.timer}">${CLK}${esc(st.knop||('Wekker '+st.timer+' minuten'))}</button>`:''}
+ ${st.let?`<div class="note warn"><strong>Let op:</strong> ${esc(st.let)}</div>`:''}
+ ${st.tip?`<div class="note tip"><strong>Tip:</strong> ${esc(st.tip)}</div>`:''}
+ </div></div>`;
+ $('#deel').innerHTML=`<b>${esc(R.naam)}</b> · ${esc(st.deel||'')}`;
+ [...$('#dots').children].forEach((d,i)=>d.className=i<cur?'done':i===cur?'now':'');
+ $('#prev').disabled=cur===0;
+ const last=cur===n-1;$('#next').classList.toggle('end',last);
+ $('#next').innerHTML=last?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu':ARROW+'Verder';
+ fit();
+}
+function fit(){const t=$('#txt');if(!t)return;let f=1;t.style.setProperty('--f',f);while(t.scrollHeight>t.clientHeight+1&&f>.55){f-=.05;t.style.setProperty('--f',f)}}
+addEventListener('resize',()=>{if(R)fit()});
+function go(d){if(!R)return;const n=cur+d;if(n<0||n>=R.stappen.length)return;cur=n;render(d)}
+$('#prev').onclick=()=>go(-1);
+$('#next').onclick=()=>cur===R.stappen.length-1?home():go(1);
+function home(){view('menu');R=null;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+$('#home').onclick=home;
+$('#slot').addEventListener('click',e=>{const li=e.target.closest('li');if(li)li.classList.toggle('ok');const t=e.target.closest('.tbtn');if(t)openTimer(+t.dataset.min*60,R.stappen[cur].titel,true)});
+let sx=null,sy=0;$('#slot').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$('#slot').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?1:-1)});
+document.addEventListener('keydown',e=>{if(!R)return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
+function fromHash(){const i=RECIPES.findIndex(r=>r.id===location.hash.slice(1));if(i>=0&&(!R||R.id!==RECIPES[i].id))open(i)}
+addEventListener('hashchange',fromHash);
+
+$('#fs').onclick=async()=>{try{const d=document.documentElement;await (d.requestFullscreen||d.webkitRequestFullscreen).call(d);await screen.orientation.lock('landscape')}catch(e){}};
+async function keepAwake(){try{if('wakeLock' in navigator&&!wake){wake=await navigator.wakeLock.request('screen');wake.addEventListener('release',()=>wake=null)}}catch(e){}}
+document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&R)keepAwake()});
+
+if(matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches)document.body.classList.add('installed');
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+/* ---------- Kookwekker ---------- */
+let left=0,end=0,tick=null,ac=null,beep=null;
+const fmt=s=>{s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+function draw(){$('#tnum').textContent=fmt(tick?(end-Date.now())/1000:left);$('#tgo').textContent=tick?'Pauze':'Start'}
+function openTimer(sec,lab,start){if(start){stopAll();left=sec;$('#tlabel').textContent=lab||'Kookwekker'}$('#timer').classList.add('on');draw();if(start)run()}
+function run(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+ end=Date.now()+left*1000;clearInterval(tick);tick=setInterval(()=>{if(end-Date.now()<=0){clearInterval(tick);tick=null;left=0;ring()}draw()},250);draw()}
+function pause(){left=Math.max(0,(end-Date.now())/1000);clearInterval(tick);tick=null;draw()}
+function ring(){$('#timer').classList.add('on','ring');$('#tlabel').textContent='De tijd is om';
+ try{navigator.vibrate&&navigator.vibrate([400,200,400,200,400])}catch(e){}
+ let n=0;clearInterval(beep);beep=setInterval(()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=n%2?880:660;g.gain.value=.25;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.3)}catch(e){}if(++n>40)clearInterval(beep)},600)}
+function stopAll(){clearInterval(tick);tick=null;clearInterval(beep);$('#timer').classList.remove('ring')}
+$('#tgo').onclick=()=>tick?pause():(left>0&&run());
+$('#tstop').onclick=()=>{stopAll();left=0;$('#tlabel').textContent='Kookwekker';draw()};
+$('#tclose').onclick=()=>{clearInterval(beep);$('#timer').classList.remove('ring','on')};
+document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const a=+b.dataset.add;if(tick){end=Math.max(Date.now(),end+a*1000)}else left=Math.max(0,left+a);draw()});
+$('#clock').onclick=()=>openTimer(0,null,false);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,277 @@
+{
+ "versie": 1,
+ "recepten": [
+  {
+   "id": "peer-amandeltaart",
+   "naam": "Peer-amandeltaart",
+   "sub": "8 tot 10 stukjes · ruim 2 uur",
+   "pic": "pie",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Haal 100 gram boter en 2 eieren uit de koelkast. Die moeten zacht worden voor de vulling.",
+     "tip": "De rest van de boter blijft in de koelkast. Voor het deeg heb je koude boter nodig."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Voor het deeg",
+     "items": [
+      "200 gram bloem",
+      "100 gram koude boter",
+      "70 gram suiker",
+      "1 ei",
+      "Snufje zout"
+     ],
+     "tip": "Tik op wat je hebt klaargezet."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Voor de vulling",
+     "items": [
+      "125 gram amandelmeel",
+      "100 gram zachte boter",
+      "100 gram suiker",
+      "2 eieren",
+      "1 theelepel vanille",
+      "½ theelepel kaneel",
+      "1 eetlepel bloem"
+     ]
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Voor bovenop",
+     "items": [
+      "2 peren",
+      "2 eetlepels amandelschaafsel",
+      "1 eetlepel abrikozenjam",
+      "Poedersuiker (als je wilt)"
+     ]
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "2 kommen",
+      "Mixer",
+      "Spatel",
+      "Tafelmes en plank",
+      "Vershoudfolie",
+      "Taartvorm 24 cm",
+      "Vork",
+      "Ovenwanten",
+      "Kwastje",
+      "Zeefje"
+     ]
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "flour",
+     "wie": "zelf",
+     "titel": "Bloem, suiker en zout",
+     "tekst": "Weeg 200 gram bloem en 70 gram suiker af. Doe ze in de grote kom met een snufje zout."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "butter",
+     "wie": "zelf",
+     "titel": "Boter in blokjes",
+     "tekst": "Snijd 100 gram koude boter met het tafelmes in kleine blokjes. Doe ze in de kom."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "egg",
+     "wie": "zelf",
+     "titel": "Het ei erbij",
+     "tekst": "Breek het ei eerst in een kopje. Zitten er geen stukjes schaal in? Doe het dan in de kom."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "ball",
+     "wie": "zelf",
+     "titel": "Kneed een deegbal",
+     "tekst": "Kneed alles met je handen tot één bal. Hij is klaar als hij niet meer uit elkaar valt.",
+     "tip": "Kneed niet te lang. Van warme handen wordt het deeg plakkerig."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "fridge",
+     "wie": "zelf",
+     "titel": "Deeg in de koelkast",
+     "tekst": "Maak een platte schijf van het deeg. Wikkel hem in folie en leg hem in de koelkast.",
+     "timer": 20
+    },
+    {
+     "deel": "De vulling",
+     "pic": "heat",
+     "wie": "samen",
+     "titel": "Oven aan",
+     "tekst": "Zet samen de oven aan op 175 graden. Heb je hetelucht? Dan 160 graden.",
+     "tip": "Nu al, want de oven moet 15 minuten opwarmen."
+    },
+    {
+     "deel": "De vulling",
+     "pic": "mixer",
+     "wie": "zelf",
+     "titel": "Boter en suiker mixen",
+     "tekst": "Doe de zachte boter en 100 gram suiker in de tweede kom. Mix tot het romig is.",
+     "tip": "Stop de stekker pas in het stopcontact als de gardes erin zitten."
+    },
+    {
+     "deel": "De vulling",
+     "pic": "egg",
+     "wie": "zelf",
+     "titel": "Eieren erbij",
+     "tekst": "Breek één ei en mix het erdoor. Dan het tweede ei. Mix nog even goed."
+    },
+    {
+     "deel": "De vulling",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "De rest erbij",
+     "tekst": "Doe het amandelmeel, de bloem, vanille en kaneel erbij. Roer alles door elkaar met de spatel."
+    },
+    {
+     "deel": "De bodem",
+     "pic": "tin",
+     "wie": "zelf",
+     "titel": "Vet de vorm in",
+     "tekst": "Smeer een klein beetje boter over de bodem en de rand van de taartvorm."
+    },
+    {
+     "deel": "De bodem",
+     "pic": "press",
+     "wie": "zelf",
+     "titel": "Druk het deeg uit",
+     "tekst": "Haal het deeg uit de koelkast. Druk het met je vingers over de bodem. Maak ook een randje langs de zijkant.",
+     "tip": "Probeer de bodem overal even dik te maken."
+    },
+    {
+     "deel": "De bodem",
+     "pic": "fork",
+     "wie": "zelf",
+     "titel": "Gaatjes prikken",
+     "tekst": "Prik met een vork overal gaatjes in de bodem."
+    },
+    {
+     "deel": "Versieren",
+     "pic": "pear",
+     "wie": "samen",
+     "titel": "De peren",
+     "tekst": "Schil de peren met de dunschiller. Een volwassene snijdt ze doormidden en haalt het klokhuis eruit."
+    },
+    {
+     "deel": "Versieren",
+     "pic": "slice",
+     "wie": "zelf",
+     "titel": "Plakjes snijden",
+     "tekst": "Leg een halve peer plat op de plank. Snijd hem met het tafelmes in dunne plakjes."
+    },
+    {
+     "deel": "Versieren",
+     "pic": "fill",
+     "wie": "zelf",
+     "titel": "Vulling erin",
+     "tekst": "Schep de amandelvulling op de bodem. Strijk hem glad met de spatel."
+    },
+    {
+     "deel": "Versieren",
+     "pic": "flower",
+     "wie": "zelf",
+     "titel": "Leg de peren erop",
+     "tekst": "Maak een bloem of een zonnetje. Druk de plakjes een klein beetje in de vulling."
+    },
+    {
+     "deel": "Versieren",
+     "pic": "almond",
+     "wie": "zelf",
+     "titel": "Amandelschaafsel",
+     "tekst": "Strooi 2 eetlepels amandelschaafsel over de taart."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "oven",
+     "wie": "samen",
+     "titel": "De oven in",
+     "tekst": "Doe de ovenwanten aan. De volwassene doet de deur open. Jij zet de taart op het rooster.",
+     "let": "De oven is heel heet."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "clock",
+     "wie": "zelf",
+     "titel": "Wekker op 40 minuten",
+     "tekst": "Tik op de knop. De wekker piept als de tijd om is.",
+     "timer": 40,
+     "tip": "Laat de ovendeur dicht. Kijken mag door het raampje."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "look",
+     "wie": "samen",
+     "titel": "Is hij klaar?",
+     "tekst": "Is de taart goudbruin? Prik met een satéprikker in het midden. Zit er geen nat beslag aan, dan is hij klaar.",
+     "timer": 5,
+     "knop": "Nog niet klaar: 5 minuten"
+    },
+    {
+     "deel": "Bakken",
+     "pic": "out",
+     "wie": "volw",
+     "titel": "Uit de oven",
+     "tekst": "De oven en de vorm zijn heel heet. Een volwassene haalt de taart eruit. Jij legt een rooster klaar."
+    },
+    {
+     "deel": "Afmaken",
+     "pic": "cool",
+     "wie": "zelf",
+     "titel": "Laten afkoelen",
+     "tekst": "Laat de taart afkoelen voordat je hem versiert.",
+     "timer": 30,
+     "tip": "Voelt de vorm na 30 minuten nog warm? Wacht dan nog even."
+    },
+    {
+     "deel": "Afmaken",
+     "pic": "jam",
+     "wie": "samen",
+     "titel": "Jam warm maken",
+     "tekst": "Doe 1 eetlepel jam en een paar druppels water in een kommetje. Een volwassene zet het 15 seconden in de magnetron.",
+     "let": "Warme jam is heet. Laat de volwassene het kommetje pakken."
+    },
+    {
+     "deel": "Afmaken",
+     "pic": "brush",
+     "wie": "zelf",
+     "titel": "Jam op de peren",
+     "tekst": "Smeer met het kwastje een dun laagje jam over de peren. Zo gaan ze glanzen."
+    },
+    {
+     "deel": "Afmaken",
+     "pic": "sugar",
+     "wie": "zelf",
+     "titel": "Poedersuiker",
+     "tekst": "Wil je poedersuiker? Tik het zeefje zachtjes boven de rand van de taart.",
+     "tip": "Niet op de jam strooien. Daar smelt het weg."
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je hebt je eigen peer-amandeltaart gebakken. Wie mag het eerste stuk?"
+    }
+   ]
+  }
+ ]
+}
