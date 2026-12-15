@@ -6,10 +6,17 @@ Kinderkookboek-app (liggend, geen scrollen) op GitHub Pages. Alle recepten staan
 
 1. Controleer het recept: hoeveelheden, temperatuur, tijden, volgorde. Zet stappen die wachten vragen (oven voorverwarmen, boter zacht laten worden) zo vroeg dat er niemand hoeft te wachten. Benoem je wijzigingen aan Bas en zeg per punt of het gecontroleerd of afgeleid is.
 2. Knip het recept in korte schermen met één handeling per scherm. Op een liggende telefoon past ongeveer: een titel van 2 tot 5 woorden, maximaal 3 korte zinnen en eventueel één tip of waarschuwing van één zin. Lijstjes: maximaal 12 korte regels.
-3. Laat kinderen zoveel mogelijk zelf doen. `samen` gebruik je bij hete dingen, scherpe messen en de magnetron met hete inhoud. `volw` gebruik je alleen als een kind het echt niet mag doen, zoals iets uit een hete oven halen.
-4. Voeg het recept toe aan `recepten.json` (achteraan in `recepten`) en controleer of de JSON geldig is.
-5. Zet in `sw.js` het versienummer van `CACHE` één hoger (bijvoorbeeld `kookboek-v2`). Dat hoeft alleen als `index.html` of `sw.js` is veranderd. Bij alleen een nieuw recept is het niet nodig.
-6. Commit en push naar `main`. Na ongeveer een minuut staat het online. De telefoon haalt het op zodra de app met internet wordt geopend.
+3. Herschrijf elke tekst voor kinderen van ongeveer 5 tot 10 jaar. Neem nooit de zinnen van het oorspronkelijke recept over.
+   - Spreek het kind aan met "je" en geef één opdracht per zin: "Doe de suiker in de kom."
+   - Gebruik korte, gewone woorden. Leg een kookwoord uit of vervang het: niet "blancheren" maar "kook de bonen 3 minuten". Ook "voorverwarmen", "invetten" en "romig mixen" leg je uit.
+   - Zeg wat het kind ziet, voelt of hoort, zodat het weet wanneer het klaar is: "tot het licht en zacht is", "als de bal niet meer uit elkaar valt".
+   - Gebruik getallen en eenheden die een kind kan afmeten: gram op de weegschaal, eetlepel, theelepel. Een "snufje" is goed. "Naar smaak" en "een scheutje" niet.
+   - Schrijf zonder uitroeptekens, en zonder "voorzichtig" als vulwoord. Zeg wat er heet of scherp is en wat het kind dan doet.
+   - Houd het bemoedigend en luchtig, zonder kinderachtig te worden. Eindig met iets leuks in de laatste stap.
+4. Laat kinderen zoveel mogelijk zelf doen. `samen` gebruik je bij hete dingen, scherpe messen en de magnetron met hete inhoud. `volw` gebruik je alleen als een kind het echt niet mag doen, zoals iets uit een hete oven halen.
+5. Voeg het recept toe aan `recepten.json` (achteraan in `recepten`) en controleer of de JSON geldig is.
+6. Zet in `sw.js` het versienummer van `CACHE` één hoger (bijvoorbeeld `kookboek-v2`). Dat hoeft alleen als `index.html` of `sw.js` is veranderd. Bij alleen een nieuw recept is het niet nodig.
+7. Commit en push naar `main`. Na ongeveer een minuut staat het online. De telefoon haalt het op zodra de app met internet wordt geopend.
 
 ## Opbouw van een recept
 
