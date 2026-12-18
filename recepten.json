@@ -19,57 +19,17 @@
      "deel": "Klaarzetten",
      "pic": "list",
      "wie": "zelf",
-     "titel": "Voor het deeg",
-     "items": [
-      "200 gram bloem",
-      "100 gram koude boter",
-      "70 gram suiker",
-      "1 ei",
-      "Snufje zout"
-     ],
-     "tip": "Tik op wat je hebt klaargezet."
-    },
-    {
-     "deel": "Klaarzetten",
-     "pic": "list",
-     "wie": "zelf",
-     "titel": "Voor de vulling",
-     "items": [
-      "125 gram amandelmeel",
-      "100 gram zachte boter",
-      "100 gram suiker",
-      "2 eieren",
-      "1 theelepel vanille",
-      "½ theelepel kaneel",
-      "1 eetlepel bloem"
-     ]
-    },
-    {
-     "deel": "Klaarzetten",
-     "pic": "list",
-     "wie": "zelf",
-     "titel": "Voor bovenop",
-     "items": [
-      "2 peren",
-      "2 eetlepels amandelschaafsel",
-      "1 eetlepel abrikozenjam",
-      "Poedersuiker (als je wilt)"
-     ]
-    },
-    {
-     "deel": "Klaarzetten",
-     "pic": "list",
-     "wie": "zelf",
      "titel": "Spullen",
      "items": [
       "Weegschaal",
-      "2 kommen",
+      "2 kommen en een kopje",
       "Mixer",
       "Spatel",
       "Tafelmes en plank",
+      "Dunschiller",
       "Vershoudfolie",
       "Taartvorm 24 cm",
-      "Vork",
+      "Vork en satéprikker",
       "Ovenwanten",
       "Kwastje",
       "Zeefje"
@@ -77,24 +37,38 @@
     },
     {
      "deel": "Het deeg",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "200 gram bloem",
+      "70 gram suiker",
+      "Snufje zout",
+      "100 gram koude boter",
+      "1 ei"
+     ],
+     "tip": "Laat de koude boter in de koelkast tot je hem nodig hebt."
+    },
+    {
+     "deel": "Het deeg",
      "pic": "flour",
      "wie": "zelf",
      "titel": "Bloem, suiker en zout",
-     "tekst": "Weeg 200 gram bloem en 70 gram suiker af. Doe ze in de grote kom met een snufje zout."
+     "tekst": "Doe 200 gram bloem, 70 gram suiker en een snufje zout in de grote kom."
     },
     {
      "deel": "Het deeg",
      "pic": "butter",
      "wie": "zelf",
      "titel": "Boter in blokjes",
-     "tekst": "Snijd 100 gram koude boter met het tafelmes in kleine blokjes. Doe ze in de kom."
+     "tekst": "Pak de 100 gram koude boter. Snijd hem met het tafelmes in kleine blokjes. Doe ze in de kom."
     },
     {
      "deel": "Het deeg",
      "pic": "egg",
      "wie": "zelf",
      "titel": "Het ei erbij",
-     "tekst": "Breek het ei eerst in een kopje. Zitten er geen stukjes schaal in? Doe het dan in de kom."
+     "tekst": "Breek 1 ei eerst in een kopje. Zitten er geen stukjes schaal in? Doe het dan in de kom."
     },
     {
      "deel": "Het deeg",
@@ -122,10 +96,25 @@
     },
     {
      "deel": "De vulling",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "100 gram zachte boter",
+      "100 gram suiker",
+      "2 eieren",
+      "125 gram amandelmeel",
+      "1 eetlepel bloem",
+      "1 theelepel vanille",
+      "½ theelepel kaneel"
+     ]
+    },
+    {
+     "deel": "De vulling",
      "pic": "mixer",
      "wie": "zelf",
      "titel": "Boter en suiker mixen",
-     "tekst": "Doe de zachte boter en 100 gram suiker in de tweede kom. Mix tot het romig is.",
+     "tekst": "Doe 100 gram zachte boter en 100 gram suiker in de tweede kom. Mix tot het licht en zacht is.",
      "tip": "Stop de stekker pas in het stopcontact als de gardes erin zitten."
     },
     {
@@ -133,21 +122,21 @@
      "pic": "egg",
      "wie": "zelf",
      "titel": "Eieren erbij",
-     "tekst": "Breek één ei en mix het erdoor. Dan het tweede ei. Mix nog even goed."
+     "tekst": "Breek 1 ei en mix het erdoor. Doe daarna het tweede ei erbij. Mix nog even goed."
     },
     {
      "deel": "De vulling",
      "pic": "spoon",
      "wie": "zelf",
      "titel": "De rest erbij",
-     "tekst": "Doe het amandelmeel, de bloem, vanille en kaneel erbij. Roer alles door elkaar met de spatel."
+     "tekst": "Doe 125 gram amandelmeel, 1 eetlepel bloem, 1 theelepel vanille en ½ theelepel kaneel erbij. Roer alles door elkaar met de spatel."
     },
     {
      "deel": "De bodem",
      "pic": "tin",
      "wie": "zelf",
      "titel": "Vet de vorm in",
-     "tekst": "Smeer een klein beetje boter over de bodem en de rand van de taartvorm."
+     "tekst": "Smeer een klein beetje boter over de bodem en de rand van de taartvorm. Pak die boter uit de koelkast."
     },
     {
      "deel": "De bodem",
@@ -166,10 +155,20 @@
     },
     {
      "deel": "Versieren",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "2 peren",
+      "2 eetlepels amandelschaafsel"
+     ]
+    },
+    {
+     "deel": "Versieren",
      "pic": "pear",
      "wie": "samen",
      "titel": "De peren",
-     "tekst": "Schil de peren met de dunschiller. Een volwassene snijdt ze doormidden en haalt het klokhuis eruit."
+     "tekst": "Schil 2 peren met de dunschiller. Een volwassene snijdt ze doormidden en haalt het klokhuis eruit."
     },
     {
      "deel": "Versieren",
@@ -243,6 +242,16 @@
     },
     {
      "deel": "Afmaken",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "1 eetlepel abrikozenjam",
+      "1 eetlepel poedersuiker (als je wilt)"
+     ]
+    },
+    {
+     "deel": "Afmaken",
      "pic": "jam",
      "wie": "samen",
      "titel": "Jam warm maken",
@@ -261,7 +270,7 @@
      "pic": "sugar",
      "wie": "zelf",
      "titel": "Poedersuiker",
-     "tekst": "Wil je poedersuiker? Tik het zeefje zachtjes boven de rand van de taart.",
+     "tekst": "Wil je poedersuiker? Doe 1 eetlepel in het zeefje. Tik het zachtjes boven de rand van de taart.",
      "tip": "Niet op de jam strooien. Daar smelt het weg."
     },
     {

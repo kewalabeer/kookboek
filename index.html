@@ -262,18 +262,28 @@ if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(
 /* ---------- Kookwekker ---------- */
 let left=0,end=0,tick=null,ac=null,beep=null;
 const fmt=s=>{s=Math.max(0,Math.ceil(s));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
-function draw(){$('#tnum').textContent=fmt(tick?(end-Date.now())/1000:left);$('#tgo').textContent=tick?'Pauze':'Start'}
+function draw(){$('#tnum').textContent=fmt(tick?(end-Date.now())/1000:left);$('#tgo').textContent=$('#timer').classList.contains('ring')?'Stil':tick?'Pauze':'Start'}
 function openTimer(sec,lab,start){if(start){stopAll();left=sec;$('#tlabel').textContent=lab||'Kookwekker'}$('#timer').classList.add('on');draw();if(start)run()}
-function run(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume()}catch(e){}
+function wav(){const r=22050,seg=[[880,.25],[0,.1],[880,.25],[0,.1],[1175,.35],[0,.55]];let n=0;seg.forEach(x=>n+=Math.round(x[1]*r));const b=new ArrayBuffer(44+n*2),v=new DataView(b),w=(o,t)=>{for(let i=0;i<t.length;i++)v.setUint8(o+i,t.charCodeAt(i))};
+ w(0,'RIFF');v.setUint32(4,36+n*2,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,r,true);v.setUint32(28,r*2,true);v.setUint16(32,2,true);v.setUint16(34,16,true);w(36,'data');v.setUint32(40,n*2,true);
+ let o=44;seg.forEach(([f,d])=>{const m=Math.round(d*r);for(let i=0;i<m;i++){const env=Math.min(1,i/200,(m-i)/200);const x=f?(Math.sin(2*Math.PI*f*i/r)>0?1:-1)*.55*env:0;v.setInt16(o,x*32767,true);o+=2}});
+ return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+let snd=null,stopT=null;
+function unlock(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=880;g.gain.value=.15;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.08)}catch(e){}
+ try{if(!snd){snd=new Audio(wav());snd.loop=true}snd.muted=true;const p=snd.play();p&&p.then(()=>{snd.pause();snd.currentTime=0;snd.muted=false}).catch(()=>{snd.muted=false})}catch(e){}}
+function run(){unlock();keepAwake();
  end=Date.now()+left*1000;clearInterval(tick);tick=setInterval(()=>{if(end-Date.now()<=0){clearInterval(tick);tick=null;left=0;ring()}draw()},250);draw()}
 function pause(){left=Math.max(0,(end-Date.now())/1000);clearInterval(tick);tick=null;draw()}
 function ring(){$('#timer').classList.add('on','ring');$('#tlabel').textContent='De tijd is om';
  try{navigator.vibrate&&navigator.vibrate([400,200,400,200,400])}catch(e){}
- let n=0;clearInterval(beep);beep=setInterval(()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.frequency.value=n%2?880:660;g.gain.value=.25;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.3)}catch(e){}if(++n>40)clearInterval(beep)},600)}
-function stopAll(){clearInterval(tick);tick=null;clearInterval(beep);$('#timer').classList.remove('ring')}
-$('#tgo').onclick=()=>tick?pause():(left>0&&run());
+ let ok=false;try{if(snd){snd.muted=false;snd.volume=1;snd.currentTime=0;const p=snd.play();ok=true;p&&p.catch(()=>beepWA())}}catch(e){}if(!ok)beepWA();
+ clearTimeout(stopT);stopT=setTimeout(silence,60000)}
+function beepWA(){try{ac.resume()}catch(e){}let n=0;clearInterval(beep);beep=setInterval(()=>{try{const o=ac.createOscillator(),g=ac.createGain();o.type='square';o.frequency.value=n%2?1175:880;g.gain.value=.5;o.connect(g);g.connect(ac.destination);o.start();o.stop(ac.currentTime+.3)}catch(e){}if(++n>100)clearInterval(beep)},600)}
+function silence(){clearInterval(beep);clearTimeout(stopT);try{snd&&snd.pause()}catch(e){}}
+function stopAll(){clearInterval(tick);tick=null;silence();$('#timer').classList.remove('ring')}
+$('#tgo').onclick=()=>{if($('#timer').classList.contains('ring')){silence();$('#timer').classList.remove('ring');draw();return}tick?pause():(left>0&&run())};
 $('#tstop').onclick=()=>{stopAll();left=0;$('#tlabel').textContent='Kookwekker';draw()};
-$('#tclose').onclick=()=>{clearInterval(beep);$('#timer').classList.remove('ring','on')};
+$('#tclose').onclick=()=>{silence();$('#timer').classList.remove('ring','on')};
 document.querySelectorAll('[data-add]').forEach(b=>b.onclick=()=>{const a=+b.dataset.add;if(tick){end=Math.max(Date.now(),end+a*1000)}else left=Math.max(0,left+a);draw()});
 $('#clock').onclick=()=>openTimer(0,null,false);
 }

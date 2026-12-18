@@ -49,7 +49,13 @@ Kinderkookboek-app (liggend, geen scrollen) op GitHub Pages. Alle recepten staan
 | tip    | nee | één zin, met het label "Tip:" |
 | let    | nee | één zin, met het label "Let op:" (waarschuwing, rood) |
 
-Begin elk recept met een stap "Was je handen" en lijstjes voor de ingrediënten en de spullen. Sluit af met de stap "Klaar" (`pic: "star"`).
+Begin elk recept met een stap "Was je handen" en een lijstje met alle spullen. Sluit af met de stap "Klaar" (`pic: "star"`).
+
+Ingrediënten zet je niet allemaal vooraf klaar, maar per onderdeel:
+
+- Elk onderdeel (`deel`) waarin ingrediënten nodig zijn, begint met een lijststap met titel "Zet klaar" en alleen de ingrediënten van dat onderdeel, met hoeveelheid.
+- Noem de hoeveelheid opnieuw in elke stap waarin een ingrediënt erbij gaat: "Doe 100 gram suiker in de kom", niet "Doe de suiker erbij". Zo weet het kind welke suiker of boter bedoeld is als die vaker in het recept zit.
+- Moet iets vroeg uit de koelkast om zacht te worden, zet dat dan in de eerste stap.
 
 ## Beschikbare tekeningen (`pic`)
 
