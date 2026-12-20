@@ -1,5 +1,5 @@
 // Kookboek service worker: app offline bewaren, recepten verversen als er internet is.
-const CACHE = 'kookboek-v7';
+const CACHE = 'kookboek-v8';
 const SHELL = [
   './',
   'index.html',
@@ -24,11 +24,11 @@ self.addEventListener('activate', e => {
   );
 });
 
-// Eerst netwerk (zodat nieuwe recepten en app-updates binnenkomen), anders de bewaarde versie.
+// Eerst netwerk, altijd vers gecontroleerd (zodat nieuwe recepten en app-updates samen binnenkomen), anders de bewaarde versie.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   e.respondWith(
-    fetch(e.request)
+    fetch(e.request, { cache: 'no-cache' })
       .then(res => {
         if (res.ok) {
           const copy = res.clone();
