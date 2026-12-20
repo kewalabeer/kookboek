@@ -518,6 +518,270 @@
      "tekst": "Je hebt een echt wokgerecht gemaakt. Lukt het jou om met stokjes te eten?"
     }
    ]
+  },
+  {
+   "id": "pasta-pesto",
+   "naam": "Pasta pesto met amandelen",
+   "sub": "4 personen · 50 minuten",
+   "pic": "pasta",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Was je handen met zeep. Doe een schort voor."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Grote koekenpan",
+      "Grootste pan met deksel",
+      "Vergiet",
+      "Snijplank, scherp mes en tafelmes",
+      "Rasp en knoflookpers",
+      "Staafmixer met maatbeker",
+      "Bord en kom",
+      "Kopje",
+      "Eetlepel en theelepel",
+      "Spatel en grote lepel",
+      "4 borden"
+     ]
+    },
+    {
+     "deel": "De amandelen",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "50 gram amandelen"
+     ]
+    },
+    {
+     "deel": "De amandelen",
+     "pic": "roast",
+     "wie": "samen",
+     "titel": "Amandelen roosteren",
+     "tekst": "Doe 50 gram amandelen in de koekenpan, zonder olie. Zet het vuur laag. Schud de pan af en toe, tot ze lichtbruin zijn en lekker ruiken.",
+     "timer": 4,
+     "let": "De pan wordt heet. Pak hem alleen aan het handvat."
+    },
+    {
+     "deel": "De amandelen",
+     "pic": "cool",
+     "wie": "zelf",
+     "titel": "Laten afkoelen",
+     "tekst": "Schep de amandelen op het bord. Laat ze afkoelen. Ga ondertussen verder met de spinazie.",
+     "tip": "Zet de koekenpan weer op het fornuis. Je gebruikt hem zo weer."
+    },
+    {
+     "deel": "De spinazie",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "300 gram verse spinazie",
+      "1 eetlepel olijfolie"
+     ]
+    },
+    {
+     "deel": "De spinazie",
+     "pic": "wilt",
+     "wie": "samen",
+     "titel": "Spinazie bakken",
+     "tekst": "Doe 1 eetlepel olijfolie in de koekenpan. Zet het vuur middelhoog. Doe de 300 gram spinazie er in 3 keer in en roer tot hij slap en klein is.",
+     "timer": 3,
+     "tip": "Eerst lijkt het heel veel. Het krimpt vanzelf."
+    },
+    {
+     "deel": "De spinazie",
+     "pic": "drain",
+     "wie": "samen",
+     "titel": "Laten uitlekken",
+     "tekst": "Schep de spinazie in het vergiet. Zet het vergiet op de kom. Laat de spinazie 10 minuten afkoelen en ga verder met de pesto.",
+     "timer": 10
+    },
+    {
+     "deel": "De pesto",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "De geroosterde amandelen",
+      "30 gram verse basilicum",
+      "1 teentje knoflook",
+      "40 gram Parmezaanse kaas",
+      "6 eetlepels olijfolie",
+      "Snufje zout"
+     ]
+    },
+    {
+     "deel": "De pesto",
+     "pic": "leaf",
+     "wie": "zelf",
+     "titel": "Basilicum plukken",
+     "tekst": "Pluk de blaadjes van 30 gram basilicum. Doe ze in de maatbeker. De harde steeltjes mogen weg."
+    },
+    {
+     "deel": "De pesto",
+     "pic": "grate",
+     "wie": "zelf",
+     "titel": "Kaas raspen",
+     "tekst": "Rasp 40 gram Parmezaanse kaas op de fijne kant. Doe de kaas in de maatbeker.",
+     "let": "De rasp is scherp. Stop als het stukje kaas klein wordt."
+    },
+    {
+     "deel": "De pesto",
+     "pic": "blend",
+     "wie": "zelf",
+     "titel": "Alles in de beker",
+     "tekst": "Doe de amandelen in de maatbeker. Pers 1 teentje knoflook erboven uit. Doe er 6 eetlepels olijfolie en een snufje zout bij."
+    },
+    {
+     "deel": "De pesto",
+     "pic": "blend",
+     "wie": "samen",
+     "titel": "Pesto mixen",
+     "tekst": "Zet de staafmixer onderin de beker. Mix in korte stootjes tot het een groene saus met kleine stukjes is.",
+     "let": "Het mes van de mixer is scherp. Steek de stekker pas in het stopcontact als de mixer in de beker staat."
+    },
+    {
+     "deel": "De pesto",
+     "pic": "drain",
+     "wie": "zelf",
+     "titel": "Spinazie uitknijpen",
+     "tekst": "Is de spinazie koud? Pak hem in je handen en knijp het water eruit boven de kom.",
+     "tip": "Hoe droger de spinazie, hoe lekkerder de pesto."
+    },
+    {
+     "deel": "De pesto",
+     "pic": "leaf",
+     "wie": "zelf",
+     "titel": "Spinazie fijnsnijden",
+     "tekst": "Leg de spinazie op de plank. Snijd hem met het tafelmes in heel kleine stukjes. Roer hem door de pesto."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "400 gram pasta",
+      "1 theelepel zout",
+      "1 courgette",
+      "150 gram spekreepjes of vegaspek",
+      "1 eetlepel olijfolie"
+     ]
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "pot",
+     "wie": "samen",
+     "titel": "Water aan de kook",
+     "tekst": "Vul de grootste pan voor twee derde met water. Doe er 1 theelepel zout in. Zet hem samen op het vuur met de deksel erop."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "zuc",
+     "wie": "samen",
+     "titel": "Courgette snijden",
+     "tekst": "Snijd de courgette in de lengte doormidden. Snijd de helften in plakjes zo dik als je pink.",
+     "let": "Het mes is scherp. Houd je vingers krom en weg van het mes."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "pot",
+     "wie": "samen",
+     "titel": "Pasta koken",
+     "tekst": "Borrelt het water hard? Doe dan 400 gram pasta erin. Roer één keer goed.",
+     "timer": 10,
+     "tip": "Kijk op het pak hoe lang de pasta moet koken. Staat er een andere tijd? Houd die aan.",
+     "let": "Het water en de stoom zijn heet. Houd je arm weg boven de pan."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "bacon",
+     "wie": "samen",
+     "titel": "Spekreepjes bakken",
+     "tekst": "Doe 150 gram spekreepjes of vegaspek in de koekenpan. Bak ze op middelhoog vuur tot ze bruin en knapperig zijn.",
+     "timer": 5,
+     "tip": "Vegaspek? Doe dan eerst 1 eetlepel olijfolie in de pan."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "bacon",
+     "wie": "samen",
+     "titel": "Courgette erbij",
+     "tekst": "Doe de plakjes courgette bij de spekreepjes. Bak ze 5 minuten mee en roer af en toe. Zet daarna het vuur uit.",
+     "timer": 5
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "pot",
+     "wie": "volw",
+     "titel": "Kopje pastawater",
+     "tekst": "Is de pasta zacht, maar nog een beetje stevig? Dan schept een volwassene een kopje water uit de pan. Zet het kopje klaar."
+    },
+    {
+     "deel": "Pasta en groente",
+     "pic": "drain",
+     "wie": "volw",
+     "titel": "Afgieten",
+     "tekst": "Zet het vergiet in de gootsteen. Een volwassene giet de pasta af. Zet de lege pan terug op het fornuis."
+    },
+    {
+     "deel": "De saus",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "De pesto",
+      "Het kopje pastawater",
+      "200 gram diepvries erwtjes"
+     ]
+    },
+    {
+     "deel": "De saus",
+     "pic": "spoon",
+     "wie": "samen",
+     "titel": "Pestosaus maken",
+     "tekst": "Zet het vuur onder de lege pan laag. Doe de pesto en de helft van het pastawater erin. Roer tot het een gladde saus is."
+    },
+    {
+     "deel": "De saus",
+     "pic": "peas",
+     "wie": "samen",
+     "titel": "Erwtjes erbij",
+     "tekst": "Doe 200 gram diepvries erwtjes in de saus. Roer 3 minuten, tot de erwtjes warm zijn.",
+     "timer": 3
+    },
+    {
+     "deel": "De saus",
+     "pic": "spoon",
+     "wie": "samen",
+     "titel": "Alles door elkaar",
+     "tekst": "Doe de pasta, de spekreepjes en de courgette in de pan. Schep alles goed om. Zet het vuur uit.",
+     "tip": "Is het te droog? Doe er dan nog wat pastawater bij, een eetlepel per keer."
+    },
+    {
+     "deel": "Opdienen",
+     "pic": "pasta",
+     "wie": "zelf",
+     "titel": "Op je bord",
+     "tekst": "Schep de pasta op 4 borden. Let op dat iedereen spekjes en erwtjes krijgt."
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je hebt je eigen pesto gemaakt, met amandelen en spinazie. Dat doen de meeste grote mensen niet eens."
+    }
+   ]
   }
  ]
 }

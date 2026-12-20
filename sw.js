@@ -1,5 +1,5 @@
 // Kookboek service worker: app offline bewaren, recepten verversen als er internet is.
-const CACHE = 'kookboek-v3';
+const CACHE = 'kookboek-v4';
 const SHELL = [
   './',
   'index.html',
