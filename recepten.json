@@ -285,7 +285,7 @@
   {
    "id": "noedels-garnalen",
    "naam": "Noedels met garnalen",
-   "sub": "2 personen · 35 minuten",
+   "sub": "4 personen · 40 minuten",
    "pic": "noodles",
    "stappen": [
     {
@@ -307,10 +307,10 @@
       "Dunschiller",
       "Rasp en knoflookpers",
       "Theelepel en eetlepel",
-      "Grote pan met deksel",
+      "Grootste pan met deksel",
       "Vork",
       "Vergiet",
-      "Wok of grote koekenpan",
+      "Grote wok",
       "Spatel en 2 grote lepels",
       "Bordje en 2 kommetjes"
      ]
@@ -321,11 +321,11 @@
      "wie": "zelf",
      "titel": "Zet klaar",
      "items": [
-      "50 gram wortel",
-      "50 gram courgette",
-      "2 bosuitjes",
-      "1 teentje knoflook",
-      "15 gram gember (zo groot als je duim)"
+      "100 gram wortel",
+      "100 gram courgette",
+      "4 bosuitjes",
+      "2 teentjes knoflook",
+      "30 gram gember (2 duimen groot)"
      ]
     },
     {
@@ -333,7 +333,7 @@
      "pic": "veg",
      "wie": "samen",
      "titel": "Wortel en courgette",
-     "tekst": "Schil de wortel met de dunschiller. Snijd 50 gram wortel en 50 gram courgette in dunne reepjes, zo lang als je pink.",
+     "tekst": "Schil de wortel met de dunschiller. Snijd 100 gram wortel en 100 gram courgette in dunne reepjes, zo lang als je pink.",
      "let": "Het mes is scherp. Houd je vingers krom en weg van het mes."
     },
     {
@@ -341,7 +341,7 @@
      "pic": "veg",
      "wie": "zelf",
      "titel": "Bosuitjes in ringetjes",
-     "tekst": "Snijd de 2 bosuitjes met het tafelmes in ringetjes. Doe het witte deel in kommetje 1. Doe het groene deel in kommetje 2.",
+     "tekst": "Snijd de 4 bosuitjes met het tafelmes in ringetjes. Doe het witte deel in kommetje 1. Doe het groene deel in kommetje 2.",
      "tip": "Het groene deel strooi je straks over je bord."
     },
     {
@@ -349,7 +349,7 @@
      "pic": "grate",
      "wie": "zelf",
      "titel": "Gember raspen",
-     "tekst": "Schraap het velletje van 15 gram gember met de theelepel. Rasp de gember fijn. Doe hem in kommetje 1.",
+     "tekst": "Schraap het velletje van 30 gram gember met de theelepel. Rasp de gember fijn. Doe hem in kommetje 1.",
      "let": "De rasp is scherp. Stop als het stukje gember klein wordt."
     },
     {
@@ -357,7 +357,7 @@
      "pic": "grate",
      "wie": "zelf",
      "titel": "Knoflook persen",
-     "tekst": "Haal het velletje van 1 teentje knoflook. Pers het in de knoflookpers boven kommetje 1."
+     "tekst": "Haal het velletje van 2 teentjes knoflook. Pers ze in de knoflookpers boven kommetje 1."
     },
     {
      "deel": "De noedels",
@@ -365,7 +365,7 @@
      "wie": "zelf",
      "titel": "Zet klaar",
      "items": [
-      "200 gram ramennoedels",
+      "400 gram ramennoedels",
       "Water"
      ]
     },
@@ -374,14 +374,14 @@
      "pic": "pot",
      "wie": "samen",
      "titel": "Water aan de kook",
-     "tekst": "Vul de grote pan voor de helft met water. Zet hem samen op het vuur met de deksel erop. Wacht tot het water hard borrelt."
+     "tekst": "Vul de grootste pan voor twee derde met water. Zet hem samen op het vuur met de deksel erop. Wacht tot het water hard borrelt."
     },
     {
      "deel": "De noedels",
      "pic": "pot",
      "wie": "samen",
      "titel": "Noedels koken",
-     "tekst": "Doe 200 gram noedels in het borrelende water. Roer ze los met de vork.",
+     "tekst": "Doe 400 gram noedels in het borrelende water. Roer ze los met de vork.",
      "timer": 4,
      "tip": "Kijk op het pakje hoe lang ze moeten koken. Staat er een andere tijd? Houd die aan.",
      "let": "Het water en de stoom zijn heet. Houd je arm weg boven de pan."
@@ -399,8 +399,8 @@
      "wie": "zelf",
      "titel": "Zet klaar",
      "items": [
-      "12 grote garnalen, schoongemaakt",
-      "1 eetlepel olie"
+      "24 grote garnalen, schoongemaakt",
+      "2 eetlepels olie"
      ]
     },
     {
@@ -418,6 +418,15 @@
      "titel": "Garnalen bakken",
      "tekst": "Leg 12 garnalen met de spatel in de wok. Bak ze 3 minuten en draai ze één keer om. Ze zijn klaar als ze helemaal roze zijn.",
      "timer": 3,
+     "tip": "Bak er 12 tegelijk. Met alle 24 erin worden ze niet lekker gebakken."
+    },
+    {
+     "deel": "Garnalen bakken",
+     "pic": "shrimp",
+     "wie": "samen",
+     "titel": "De tweede 12 garnalen",
+     "tekst": "Schep de garnalen op het bordje. Doe nog 1 eetlepel olie in de wok. Bak de andere 12 garnalen op dezelfde manier.",
+     "timer": 3,
      "tip": "Heb je rauwe garnalen gepakt? Was dan eerst je handen."
     },
     {
@@ -425,7 +434,7 @@
      "pic": "shrimp",
      "wie": "samen",
      "titel": "Garnalen eruit",
-     "tekst": "Schep de garnalen met de spatel op het bordje. Laat het vuur aan."
+     "tekst": "Schep ook deze garnalen op het bordje. Laat het vuur aan."
     },
     {
      "deel": "Roerbakken",
@@ -433,12 +442,12 @@
      "wie": "zelf",
      "titel": "Zet klaar",
      "items": [
-      "1 eetlepel olie",
+      "2 eetlepels olie",
       "Kommetje 1: bosui, gember, knoflook",
       "Reepjes wortel en courgette",
-      "2 eetlepels sojasaus",
-      "2 eetlepels citroensap",
-      "1 eetlepel sesamolie"
+      "4 eetlepels sojasaus",
+      "4 eetlepels citroensap",
+      "2 eetlepels sesamolie"
      ]
     },
     {
@@ -446,7 +455,7 @@
      "pic": "wok",
      "wie": "samen",
      "titel": "Bosui, gember en knoflook",
-     "tekst": "Doe 1 eetlepel olie in de wok. Doe kommetje 1 erin. Roer 1 minuut, tot het lekker ruikt.",
+     "tekst": "Doe 2 eetlepels olie in de wok. Doe kommetje 1 erin. Roer 1 minuut, tot het lekker ruikt.",
      "timer": 1,
      "tip": "Roerbakken betekent: bakken en de hele tijd roeren. Zo brandt er niets aan.",
      "knop": "Wekker 1 minuut"
@@ -464,7 +473,7 @@
      "pic": "soy",
      "wie": "samen",
      "titel": "Garnalen en saus",
-     "tekst": "Doe de 12 garnalen terug in de wok. Doe er 2 eetlepels sojasaus en 2 eetlepels citroensap bij. Roer alles door elkaar."
+     "tekst": "Doe de 24 garnalen terug in de wok. Doe er 4 eetlepels sojasaus en 4 eetlepels citroensap bij. Roer alles door elkaar."
     },
     {
      "deel": "Roerbakken",
@@ -472,14 +481,14 @@
      "wie": "samen",
      "titel": "Noedels erbij",
      "tekst": "Doe de noedels in de wok. Schep alles om met de 2 grote lepels. Doe dat tot de noedels weer warm zijn.",
-     "timer": 2
+     "timer": 3
     },
     {
      "deel": "Roerbakken",
      "pic": "soy",
      "wie": "samen",
      "titel": "Vuur uit, sesamolie",
-     "tekst": "Zet het vuur uit en schuif de wok van de pit. Doe 1 eetlepel sesamolie erover. Schep nog één keer om.",
+     "tekst": "Zet het vuur uit en schuif de wok van de pit. Doe 2 eetlepels sesamolie erover. Schep nog één keer om.",
      "tip": "Sesamolie gaat er pas op het eind in. Dan proef je hem het best."
     },
     {
@@ -489,8 +498,8 @@
      "titel": "Zet klaar",
      "items": [
       "Kommetje 2: groene bosui",
-      "3 takjes koriander (als je wilt)",
-      "2 borden"
+      "5 takjes koriander (als je wilt)",
+      "4 borden"
      ]
     },
     {
@@ -498,7 +507,7 @@
      "pic": "noodles",
      "wie": "zelf",
      "titel": "Op je bord",
-     "tekst": "Schep de noedels op 2 borden. Strooi het groene deel van de bosui erover.",
+     "tekst": "Schep de noedels op 4 borden. Strooi het groene deel van de bosui erover.",
      "tip": "Lust je koriander? Pluk de blaadjes en strooi ze er ook over."
     },
     {
