@@ -23,6 +23,7 @@ Kinderkookboek-app (liggend, geen scrollen) op GitHub Pages. Alle recepten staan
 ```json
 {
   "id": "pannenkoeken",
+  "cat": "avondeten",
   "naam": "Pannenkoeken",
   "sub": "4 personen · 45 minuten",
   "pic": "pie",
@@ -31,6 +32,7 @@ Kinderkookboek-app (liggend, geen scrollen) op GitHub Pages. Alle recepten staan
 ```
 
 - `id`: kleine letters en streepjes, uniek.
+- `cat`: categorie in het menu, `avondeten` of `lekkers` (koekjes, taart, toetjes). Zonder `cat` komt een recept bij Avondeten. Een nieuwe categorie voeg je toe als knop in `#tabs` in `index.html`.
 - `sub`: korte regel onder de naam in het menu.
 - `pic`: tekening op de menukaart (zie de lijst hieronder).
 
@@ -59,6 +61,6 @@ Ingrediënten zet je niet allemaal vooraf klaar, maar per onderdeel:
 
 ## Beschikbare tekeningen (`pic`)
 
-book, hands, list, flour, butter, egg, ball, fridge, oven, heat, mixer, spoon, tin, press, fork, pear, slice, fill, flower, almond, mitt, clock, look, out, cool, jam, brush, sugar, pie, star
+book, hands, list, flour, butter, egg, ball, fridge, oven, heat, mixer, spoon, tin, press, fork, pear, slice, fill, flower, almond, mitt, clock, look, out, cool, jam, brush, sugar, pie, star, veg, grate, pot, drain, wok, shrimp, soy, noodles, leaf, blend, peas, zuc, proc, roll, cutter, cookie, banana, loaf, crumbs, glass, berry, pasta, roast, bacon, wilt
 
 Past er geen enkele tekening, kies dan de tekening die er het dichtst bij komt. Een nieuwe tekening voeg je toe als eenvoudige SVG in het `P`-object in `index.html`, met een viewBox van 120 bij 120 en de kleuren uit `C`. Verhoog daarna de versie van de cache.

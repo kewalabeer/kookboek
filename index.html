@@ -32,7 +32,10 @@ svg{display:block}
 <style>
 #menu{grid-template-columns:minmax(0,34fr) minmax(0,66fr);gap:2.5vw;background:radial-gradient(90% 120% at 0% 0%,#2f4777 0%,var(--bg) 65%)}
 .mleft{display:flex;flex-direction:column;justify-content:center;gap:.5rem;padding-left:2vw}
-.mleft svg{width:22dvh;height:22dvh}
+.mleft svg{width:17dvh;height:17dvh}
+.tabs{display:flex;gap:.4rem;margin-top:.2rem}
+.tab{flex:1;min-height:48px;border-radius:14px;background:var(--bg2);font-weight:800;font-size:.85rem;padding:0 .4rem}
+.tab.on{background:var(--apri);color:#2a1700;box-shadow:0 .2rem 0 #9a5d10}
 .mleft h1{font-size:2.3rem;line-height:1;margin:0;font-weight:800}
 .mleft p{margin:0;color:var(--soft);font-size:.9rem}
 .installed .chip{display:none}
@@ -53,7 +56,8 @@ svg{display:block}
   <div class="mleft">
     <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="48" fill="#26395f"/><path d="M22 58h56l-6 22H28z" fill="#fbf5e9"/><path d="M30 58c0-14 9-22 20-22s20 8 20 22" fill="none" stroke="#fbf5e9" stroke-width="6"/><circle cx="50" cy="30" r="9" fill="#f6a945"/><path d="M36 66h28" stroke="#c3dd5e" stroke-width="5" stroke-linecap="round"/></svg>
     <h1>Ons kookboek</h1>
-    <p>Kies een recept. Je kookt zelf, stap voor stap.</p>
+    <p>Wat ga je maken?</p>
+    <div class="tabs" id="tabs"><button class="tab" data-cat="avondeten">Avondeten</button><button class="tab" data-cat="lekkers">Lekkers</button></div>
     <button class="chip" id="fs">Volledig scherm</button>
   </div>
   <div class="mright">
@@ -162,7 +166,7 @@ egg:S(`<path d="M50 20c16 0 28 26 28 44S66 92 50 92 22 82 22 64 34 20 50 20z" fi
 ball:S(`${bowl}<circle cx="60" cy="48" r="24" fill="${C.d}"/><path d="M46 42c6-4 14-4 20 2" stroke="${C.k}" stroke-width="3" fill="none" stroke-linecap="round"/>`),
 fridge:S(`<rect x="28" y="8" width="64" height="104" rx="10" fill="${C.c}"/><path d="M28 46h64" stroke="${C.s}" stroke-width="4"/><path d="M80 22v14M80 58v20" stroke="${C.b}" stroke-width="6" stroke-linecap="round"/><g stroke="${C.s}" stroke-width="3" stroke-linecap="round"><path d="M10 30h10M6 42h10"/></g>`),
 oven:S(`<rect x="14" y="14" width="92" height="92" rx="12" fill="${C.c}"/><rect x="14" y="14" width="92" height="20" rx="10" fill="${C.s}"/><circle cx="32" cy="24" r="5" fill="${C.b}"/><circle cx="50" cy="24" r="5" fill="${C.b}"/><rect x="26" y="44" width="68" height="50" rx="8" fill="${C.b}"/><rect x="32" y="50" width="56" height="38" rx="5" fill="${C.h}" opacity=".55"/>`),
-heat:S(`<rect x="14" y="14" width="92" height="92" rx="12" fill="${C.c}"/><rect x="26" y="44" width="68" height="50" rx="8" fill="${C.b}"/><text x="60" y="78" text-anchor="middle" font-size="24" font-weight="800" fill="${C.a}" font-family="sans-serif">175°</text><circle cx="32" cy="26" r="6" fill="${C.h}"/><circle cx="52" cy="26" r="6" fill="${C.b}"/>`),
+heat:S(`<rect x="14" y="14" width="92" height="92" rx="12" fill="${C.c}"/><rect x="26" y="44" width="68" height="50" rx="8" fill="${C.b}"/><rect x="32" y="50" width="56" height="38" rx="5" fill="${C.h}" opacity=".35"/><circle cx="34" cy="28" r="8" fill="${C.s}"/><path d="M34 28l5-5" stroke="${C.b}" stroke-width="3" stroke-linecap="round"/><circle cx="56" cy="28" r="8" fill="${C.s}"/><path d="M56 28v-6" stroke="${C.b}" stroke-width="3" stroke-linecap="round"/><circle cx="88" cy="28" r="5" fill="${C.h}"/>`),
 mixer:S(`${bowl}<path d="M30 54c8-8 52-8 60 0" fill="#fff3c4"/><rect x="58" y="6" width="46" height="24" rx="10" fill="${C.a}" transform="rotate(20 81 18)"/><path d="M66 32l-6 22M76 34l-4 20" stroke="${C.s}" stroke-width="4" stroke-linecap="round"/>`),
 spoon:S(`${bowl}<path d="M30 54c8-8 52-8 60 0" fill="${C.d}"/><path d="M92 10L62 52" stroke="${C.k}" stroke-width="7" stroke-linecap="round"/><ellipse cx="60" cy="54" rx="7" ry="10" fill="${C.k}" transform="rotate(35 60 54)"/>`),
 tin:S(`<ellipse cx="60" cy="74" rx="48" ry="18" fill="${C.s}"/><ellipse cx="60" cy="66" rx="48" ry="18" fill="${C.c}"/><ellipse cx="60" cy="66" rx="38" ry="12" fill="#e9eef8"/><rect x="74" y="28" width="22" height="16" rx="4" fill="#ffe58a" transform="rotate(-20 85 36)"/>`),
@@ -196,6 +200,14 @@ blend:S(`<path d="M30 60h52l-6 48H36z" fill="${C.s}" opacity=".9"/><path d="M34 
 peas:S(`${bowl}<g fill="${C.p}" stroke="${C.pd}" stroke-width="2">${[[34,50],[48,46],[62,44],[76,46],[88,52],[42,38],[56,34],[70,36],[60,24],[30,58],[90,58]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7"/>`).join('')}</g>`),
 zuc:S(`<rect x="8" y="78" width="104" height="18" rx="6" fill="${C.k}"/>${[[26,64],[52,62],[78,64]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="13" fill="${C.p}" stroke="${C.pd}" stroke-width="3"/><circle cx="${x}" cy="${y}" r="7" fill="#eef6c8"/>`).join('')}<path d="M30 44c0-14 50-26 66-20 6 4 0 12-8 14-20 6-44 12-58 6z" fill="${C.pd}"/><path d="M104 8L86 40" stroke="${C.s}" stroke-width="7" stroke-linecap="round"/>`),
 proc:S(`<rect x="24" y="84" width="72" height="26" rx="8" fill="${C.c}"/><circle cx="44" cy="97" r="5" fill="${C.a}"/><rect x="60" y="93" width="22" height="8" rx="4" fill="${C.s}"/><path d="M30 30h60l-4 54H34z" fill="${C.s}" opacity=".9"/><path d="M34 62h52l-2 22H36z" fill="${C.p}"/><rect x="26" y="22" width="68" height="10" rx="5" fill="${C.c}"/><rect x="64" y="6" width="14" height="18" rx="4" fill="${C.c}"/><path d="M60 40v34M48 66l24-6" stroke="${C.c}" stroke-width="4" stroke-linecap="round"/>`),
+roll:S(`<rect x="10" y="84" width="100" height="14" rx="6" fill="${C.k}"/><rect x="18" y="72" width="84" height="12" rx="6" fill="${C.d}"/><rect x="26" y="50" width="68" height="20" rx="10" fill="${C.c}"/><path d="M10 60h16M94 60h16" stroke="${C.k}" stroke-width="8" stroke-linecap="round"/>`),
+cutter:S(`<rect x="10" y="84" width="100" height="14" rx="6" fill="${C.k}"/><rect x="14" y="70" width="92" height="14" rx="6" fill="${C.d}"/><path d="M40 74l4 6h7l-5 4 2 6-6-4-6 4 2-6-5-4h7z" fill="${C.k}" opacity=".6"/><path d="M76 14l8 16 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="none" stroke="${C.s}" stroke-width="5" stroke-linejoin="round"/>`),
+cookie:S(`<ellipse cx="60" cy="80" rx="52" ry="20" fill="${C.s}"/><path d="M36 46l6 12 13 2-9 9 2 13-12-6-12 6 2-13-9-9 13-2z" fill="${C.d}" stroke="${C.k}" stroke-width="2"/><path d="M82 82c-14-10-22-18-22-26 0-6 5-10 10-10 5 0 9 3 12 7 3-4 7-7 12-7 5 0 10 4 10 10 0 8-8 16-22 26z" fill="${C.d}" stroke="${C.k}" stroke-width="2"/><g fill="${C.h}"><circle cx="40" cy="64" r="2.5"/><circle cx="74" cy="60" r="2.5"/></g><g fill="${C.p}"><circle cx="48" cy="58" r="2.5"/><circle cx="88" cy="64" r="2.5"/></g><circle cx="80" cy="70" r="2.5" fill="${C.a}"/>`),
+banana:S(`${bowl}<path d="M26 44c16 12 50 12 66-6" fill="none" stroke="#ffe58a" stroke-width="16" stroke-linecap="round"/><path d="M26 44c16 12 50 12 66-6" fill="none" stroke="${C.d}" stroke-width="3" stroke-linecap="round" opacity=".6"/><path d="M92 38l6-8" stroke="${C.k}" stroke-width="5" stroke-linecap="round"/><path d="M100 8L84 44M94 6l-6 14M106 12l-8 12" stroke="${C.s}" stroke-width="4" stroke-linecap="round"/>`),
+loaf:S(`<rect x="12" y="88" width="96" height="10" rx="5" fill="${C.s}"/><path d="M20 56h80v28c0 4-3 6-6 6H26c-3 0-6-2-6-6z" fill="${C.k}"/><path d="M18 60c0-18 20-26 42-26s42 8 42 26z" fill="#d79a3f"/><path d="M36 48c8-6 16-6 24-2 8-4 16-4 24 2" stroke="${C.k}" stroke-width="3" fill="none" stroke-linecap="round"/><g fill="#ffe58a" stroke="${C.d}" stroke-width="1.5"><ellipse cx="44" cy="42" rx="6" ry="4"/><ellipse cx="72" cy="40" rx="6" ry="4"/></g>`),
+crumbs:S(`<path d="M24 34h72v60c0 4-3 6-6 6H30c-3 0-6-2-6-6z" fill="${C.s}" opacity=".75"/><rect x="22" y="28" width="76" height="8" rx="3" fill="${C.h}"/><g fill="${C.d}">${[[36,86],[48,90],[62,84],[76,88],[84,80],[42,76],[56,72],[70,76],[50,62],[66,60]].map(([x,y],i)=>`<rect x="${x-4}" y="${y-3}" width="${6+i%3*2}" height="6" rx="2" transform="rotate(${i*30} ${x} ${y})"/>`).join('')}</g><rect x="14" y="50" width="92" height="16" rx="8" fill="${C.c}" transform="rotate(-12 60 58)"/>`),
+glass:S(`<path d="M34 14h52l-6 94H40z" fill="${C.s}" opacity=".5"/><path d="M36 30h48l-1 16H37z" fill="#f4ead6"/><path d="M37 46h46l-1 14H38z" fill="${C.k}"/><path d="M38 60h44l-1 16H39z" fill="#f4ead6"/><path d="M39 76h42l-1 14H40z" fill="${C.k}"/><path d="M40 90h40l-1 16H41z" fill="#f4ead6"/><g fill="${C.h}"><circle cx="50" cy="24" r="6"/><circle cx="68" cy="22" r="6"/></g><circle cx="59" cy="18" r="6" fill="#5b6fd6"/><path d="M34 14h52l-6 94H40z" fill="none" stroke="${C.s}" stroke-width="3"/>`),
+berry:S(`${bowl}<g fill="#5b6fd6">${[[34,50],[46,44],[76,46],[88,52],[56,36],[30,58]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7"/>`).join('')}</g><g fill="${C.h}">${[[60,48],[70,38],[44,56],[84,58]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="8"/>`).join('')}</g>`),
 pasta:S(`<ellipse cx="60" cy="72" rx="52" ry="26" fill="#c97f1f"/><ellipse cx="60" cy="68" rx="52" ry="26" fill="${C.a}"/><ellipse cx="60" cy="66" rx="38" ry="17" fill="#8fbf4a"/><g fill="#ffe58a" stroke="${C.d}" stroke-width="1.5">${[[40,60,20],[58,56,-30],[74,62,40],[48,72,-10],[68,74,25],[56,64,70]].map(([x,y,r])=>`<rect x="${x-9}" y="${y-4}" width="18" height="8" rx="3" transform="rotate(${r} ${x} ${y})"/>`).join('')}</g><g fill="${C.pd}"><circle cx="36" cy="70" r="3.5"/><circle cx="84" cy="66" r="3.5"/><circle cx="62" cy="78" r="3.5"/></g><g fill="${C.h}"><rect x="76" y="56" width="10" height="4" rx="2"/><rect x="34" y="58" width="10" height="4" rx="2"/></g>`)
 };
 const pan0=`<path d="M12 56h76c0 16-12 26-38 26S12 72 12 56z" fill="${C.s}"/><rect x="8" y="52" width="84" height="8" rx="4" fill="${C.c}"/><path d="M90 56h24" stroke="${C.k}" stroke-width="8" stroke-linecap="round"/><g fill="${C.h}"><path d="M34 112c-6-4-4-10 0-14 1 5 5 6 4 14z"/><path d="M50 112c-6-4-4-10 0-14 1 5 5 6 4 14z"/><path d="M66 112c-6-4-4-10 0-14 1 5 5 6 4 14z"/></g>`;
@@ -214,15 +226,19 @@ const WHO={zelf:['✓','Dit kun je zelf'],samen:['2','Samen met een volwassene']
 const ARROW='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>';
 const CLK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg>';
 let R=null,cur=0,wake=null,page=0;const PER=4;
+let CAT='avondeten';try{CAT=localStorage.getItem('cat')||CAT}catch(e){}
 
 function menu(){
- const pages=Math.max(1,Math.ceil(RECIPES.length/PER));page=Math.min(page,pages-1);
- const list=RECIPES.slice(page*PER,page*PER+PER);
- let h=list.map((r,k)=>`<button class="rcard" data-i="${page*PER+k}">${P[r.pic]||P.star}<div><h2>${esc(r.naam)}</h2><span>${esc(r.sub)}</span><span>${r.stappen.length} stappen</span></div></button>`).join('');
+ document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.cat===CAT));
+ const all=RECIPES.filter(r=>(r.cat||'avondeten')===CAT);
+ const pages=Math.max(1,Math.ceil(all.length/PER));page=Math.min(page,pages-1);
+ const list=all.slice(page*PER,page*PER+PER);
+ let h=list.map(r=>`<button class="rcard" data-i="${RECIPES.indexOf(r)}">${P[r.pic]||P.star}<div><h2>${esc(r.naam)}</h2><span>${esc(r.sub)}</span><span>${r.stappen.length} stappen</span></div></button>`).join('');
  if(list.length<PER)h+=`<div class="rcard empty">Hier komt je volgende recept</div>`;
  $('#cards').innerHTML=h;
  $('#pager').hidden=pages<2;$('#pn').textContent=(page+1)+' / '+pages;
 }
+$('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;CAT=t.dataset.cat;page=0;try{localStorage.setItem('cat',CAT)}catch(e){}menu()});
 function load(){
  return fetch('recepten.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const list=Array.isArray(d.recepten)?d.recepten.filter(r=>r&&r.id&&r.naam&&Array.isArray(r.stappen)&&r.stappen.length):[];
@@ -261,7 +277,7 @@ addEventListener('resize',()=>{if(R)fit()});
 function go(d){if(!R)return;const n=cur+d;if(n<0||n>=R.stappen.length)return;cur=n;render(d)}
 $('#prev').onclick=()=>go(-1);
 $('#next').onclick=()=>cur===R.stappen.length-1?home():go(1);
-function home(){view('menu');R=null;try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+function home(){if(R)CAT=R.cat||'avondeten';view('menu');R=null;menu();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
 $('#home').onclick=home;
 $('#slot').addEventListener('click',e=>{const li=e.target.closest('li');if(li)li.classList.toggle('ok');const t=e.target.closest('.tbtn');if(t)openTimer(+t.dataset.min*60,R.stappen[cur].titel,true)});
 let sx=null,sy=0;$('#slot').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});

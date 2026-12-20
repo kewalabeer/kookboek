@@ -3,6 +3,7 @@
  "recepten": [
   {
    "id": "peer-amandeltaart",
+   "cat": "lekkers",
    "naam": "Peer-amandeltaart",
    "sub": "8 tot 10 stukjes · ruim 2 uur",
    "pic": "pie",
@@ -284,6 +285,7 @@
   },
   {
    "id": "noedels-garnalen",
+   "cat": "avondeten",
    "naam": "Noedels met garnalen",
    "sub": "4 personen · 40 minuten",
    "pic": "noodles",
@@ -521,6 +523,7 @@
   },
   {
    "id": "pasta-pesto",
+   "cat": "avondeten",
    "naam": "Pasta pesto met amandelen",
    "sub": "4 personen · 50 minuten",
    "pic": "pasta",
@@ -781,6 +784,427 @@
      "wie": "zelf",
      "titel": "Klaar",
      "tekst": "Je hebt je eigen pesto gemaakt, met amandelen en spinazie. Dat doen de meeste grote mensen niet eens."
+    }
+   ]
+  },
+  {
+   "id": "uitsteekkoekjes",
+   "cat": "lekkers",
+   "naam": "Koekjes met vormpjes",
+   "sub": "ongeveer 25 koekjes · 1 uur",
+   "pic": "cookie",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Was je handen met zeep. Doe een schort voor."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Grote kom",
+      "Tafelmes en plank",
+      "Eetlepel",
+      "Vershoudfolie",
+      "Deegroller",
+      "Uitsteekvormpjes",
+      "Bakplaat met bakpapier",
+      "Ovenwanten",
+      "Rooster om af te koelen"
+     ]
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "200 gram bloem",
+      "100 gram suiker",
+      "1 zakje vanillesuiker",
+      "Snufje zout",
+      "125 gram koude boter",
+      "2 eetlepels melk"
+     ],
+     "tip": "Laat de boter in de koelkast tot je hem nodig hebt."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "flour",
+     "wie": "zelf",
+     "titel": "Het droge deel",
+     "tekst": "Doe 200 gram bloem, 100 gram suiker, 1 zakje vanillesuiker en een snufje zout in de kom. Roer het door elkaar met de lepel."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "butter",
+     "wie": "zelf",
+     "titel": "Boter in blokjes",
+     "tekst": "Snijd 125 gram koude boter met het tafelmes in kleine blokjes. Doe ze in de kom."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "ball",
+     "wie": "zelf",
+     "titel": "Kneed een deegbal",
+     "tekst": "Doe 2 eetlepels melk erbij. Kneed alles met je handen tot één bal. Hij is klaar als hij niet meer uit elkaar valt.",
+     "tip": "Valt het deeg uit elkaar? Doe er nog 1 eetlepel melk bij."
+    },
+    {
+     "deel": "Het deeg",
+     "pic": "fridge",
+     "wie": "zelf",
+     "titel": "Deeg in de koelkast",
+     "tekst": "Maak een platte schijf van het deeg. Wikkel hem in folie en leg hem in de koelkast.",
+     "timer": 30
+    },
+    {
+     "deel": "Uitsteken",
+     "pic": "heat",
+     "wie": "samen",
+     "titel": "Oven aan",
+     "tekst": "Zet samen de oven aan op 180 graden. Heb je hetelucht? Dan 160 graden.",
+     "tip": "De oven moet 15 minuten opwarmen. Het deeg rust ondertussen nog even."
+    },
+    {
+     "deel": "Uitsteken",
+     "pic": "roll",
+     "wie": "zelf",
+     "titel": "Deeg uitrollen",
+     "tekst": "Strooi een beetje bloem op het aanrecht en op de deegroller. Rol het deeg uit tot het zo dik is als je pink.",
+     "tip": "Plakt het deeg? Strooi er nog een beetje bloem op."
+    },
+    {
+     "deel": "Uitsteken",
+     "pic": "cutter",
+     "wie": "zelf",
+     "titel": "Vormpjes steken",
+     "tekst": "Druk de vormpjes stevig in het deeg. Leg de koekjes op de bakplaat met een klein beetje ruimte ertussen."
+    },
+    {
+     "deel": "Uitsteken",
+     "pic": "ball",
+     "wie": "zelf",
+     "titel": "Restjes",
+     "tekst": "Kneed de restjes deeg weer tot een bal. Rol hem uit en steek er nog meer koekjes uit. Doe dat tot het deeg op is."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "oven",
+     "wie": "samen",
+     "titel": "De oven in",
+     "tekst": "Doe de ovenwanten aan. De volwassene doet de deur open. Jij schuift de bakplaat in het midden van de oven.",
+     "let": "De oven is heel heet."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "clock",
+     "wie": "zelf",
+     "titel": "Wekker op 12 minuten",
+     "tekst": "Tik op de knop. De wekker piept als de tijd om is.",
+     "timer": 12,
+     "tip": "Laat de ovendeur dicht. Kijken mag door het raampje."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "look",
+     "wie": "samen",
+     "titel": "Zijn ze klaar?",
+     "tekst": "Zijn de randjes lichtbruin? Dan zijn ze klaar. Anders bak je ze nog 2 minuten.",
+     "timer": 2,
+     "knop": "Nog niet klaar: 2 minuten"
+    },
+    {
+     "deel": "Bakken",
+     "pic": "out",
+     "wie": "volw",
+     "titel": "Uit de oven",
+     "tekst": "De bakplaat is heel heet. Een volwassene haalt hem eruit. Jij legt het rooster klaar."
+    },
+    {
+     "deel": "Afkoelen",
+     "pic": "cool",
+     "wie": "zelf",
+     "titel": "Laten afkoelen",
+     "tekst": "Laat de koekjes 10 minuten op de bakplaat liggen. Leg ze dan op het rooster. Warm zijn ze nog zacht, koud worden ze knapperig.",
+     "timer": 10
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je hebt een hele berg koekjes gebakken. Welke vorm eet jij als eerste?"
+    }
+   ]
+  },
+  {
+   "id": "bananenbrood",
+   "cat": "lekkers",
+   "naam": "Bananenbrood",
+   "sub": "10 plakken · 1 uur 30 minuten",
+   "pic": "loaf",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Haal 100 gram boter en 2 eieren uit de koelkast. Die moeten zacht worden. Was daarna je handen."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Grote kom en een kopje",
+      "Mixer",
+      "Vork",
+      "Spatel",
+      "Cakevorm van 25 cm",
+      "Bakpapier",
+      "Satéprikker",
+      "Ovenwanten",
+      "Rooster om af te koelen"
+     ]
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "heat",
+     "wie": "samen",
+     "titel": "Oven aan",
+     "tekst": "Zet samen de oven aan op 175 graden. Heb je hetelucht? Dan 160 graden.",
+     "tip": "Nu al, want de oven moet 15 minuten opwarmen."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "tin",
+     "wie": "zelf",
+     "titel": "Vorm klaarmaken",
+     "tekst": "Smeer een klein beetje boter in de cakevorm. Leg er een stuk bakpapier in. Zo komt het brood er straks makkelijk uit."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "100 gram zachte boter",
+      "100 gram bruine basterdsuiker",
+      "2 eieren",
+      "3 rijpe bananen",
+      "200 gram zelfrijzend bakmeel",
+      "1 theelepel kaneel",
+      "Snufje zout"
+     ],
+     "tip": "Hoe meer bruine vlekjes op de bananen, hoe zoeter het brood."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "mixer",
+     "wie": "zelf",
+     "titel": "Boter en suiker mixen",
+     "tekst": "Doe 100 gram zachte boter en 100 gram basterdsuiker in de kom. Mix tot het licht en zacht is.",
+     "tip": "Stop de stekker pas in het stopcontact als de gardes erin zitten."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "egg",
+     "wie": "zelf",
+     "titel": "Eieren erbij",
+     "tekst": "Breek 1 ei in het kopje. Geen stukjes schaal? Mix het ei door het beslag. Doe daarna hetzelfde met het tweede ei."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "banana",
+     "wie": "zelf",
+     "titel": "Bananen prakken",
+     "tekst": "Pel 3 bananen. Prak ze met de vork tot moes. Roer de moes met de spatel door het beslag."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "Meel erbij",
+     "tekst": "Doe 200 gram zelfrijzend bakmeel, 1 theelepel kaneel en een snufje zout erbij. Roer met de spatel tot je geen wit meel meer ziet.",
+     "tip": "Niet te lang roeren. Dan blijft het brood luchtig."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "fill",
+     "wie": "zelf",
+     "titel": "In de vorm",
+     "tekst": "Schep het beslag in de cakevorm. Strijk de bovenkant glad met de spatel."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "oven",
+     "wie": "samen",
+     "titel": "De oven in",
+     "tekst": "Doe de ovenwanten aan. De volwassene doet de deur open. Jij zet de vorm in het midden van de oven.",
+     "let": "De oven is heel heet."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "clock",
+     "wie": "zelf",
+     "titel": "Wekker op 55 minuten",
+     "tekst": "Tik op de knop. De wekker piept als de tijd om is.",
+     "timer": 55,
+     "tip": "Laat de ovendeur dicht. Kijken mag door het raampje."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "look",
+     "wie": "samen",
+     "titel": "Is hij klaar?",
+     "tekst": "Prik samen met een satéprikker in het midden. Zit er geen nat beslag aan, dan is hij klaar.",
+     "timer": 5,
+     "knop": "Nog niet klaar: 5 minuten"
+    },
+    {
+     "deel": "Bakken",
+     "pic": "out",
+     "wie": "volw",
+     "titel": "Uit de oven",
+     "tekst": "De oven en de vorm zijn heel heet. Een volwassene haalt het brood eruit. Jij legt het rooster klaar."
+    },
+    {
+     "deel": "Afkoelen",
+     "pic": "cool",
+     "wie": "zelf",
+     "titel": "Laten afkoelen",
+     "tekst": "Laat het brood 30 minuten in de vorm afkoelen. Til het daarna aan het bakpapier uit de vorm.",
+     "timer": 30
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je eigen bananenbrood is klaar. Snijd samen een plak. Lekker met een beetje boter."
+    }
+   ]
+  },
+  {
+   "id": "kwarktoetje",
+   "cat": "lekkers",
+   "naam": "Kwarktoetje met kruimels",
+   "sub": "4 glazen · 20 minuten",
+   "pic": "glass",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Was je handen met zeep. Doe een schort voor."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Kom",
+      "Vergiet",
+      "Diepvrieszakje",
+      "Deegroller",
+      "Eetlepel en theelepel",
+      "Vork",
+      "4 glazen"
+     ]
+    },
+    {
+     "deel": "De kruimels",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "100 gram speculaas of bastogne"
+     ]
+    },
+    {
+     "deel": "De kruimels",
+     "pic": "crumbs",
+     "wie": "zelf",
+     "titel": "Koekjes kapot rollen",
+     "tekst": "Doe 100 gram koekjes in het zakje. Draai het dicht. Rol met de deegroller over het zakje tot je kleine kruimels hebt.",
+     "tip": "Je mag er ook zachtjes op slaan. Dat is het leukste stukje."
+    },
+    {
+     "deel": "De kwark",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "500 gram kwark",
+      "2 eetlepels honing",
+      "1 zakje vanillesuiker"
+     ]
+    },
+    {
+     "deel": "De kwark",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "Kwark roeren",
+     "tekst": "Doe 500 gram kwark in de kom. Doe er 2 eetlepels honing en 1 zakje vanillesuiker bij. Roer tot het glad is.",
+     "tip": "Proef met een schoon lepeltje. Nog niet zoet genoeg? Doe er 1 theelepel honing bij."
+    },
+    {
+     "deel": "Het fruit",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "250 gram blauwe bessen of frambozen"
+     ],
+     "tip": "Diepvriesfruit mag ook. Laat het dan eerst een uur ontdooien."
+    },
+    {
+     "deel": "Het fruit",
+     "pic": "berry",
+     "wie": "zelf",
+     "titel": "Fruit klaarmaken",
+     "tekst": "Spoel 250 gram fruit in het vergiet. Prak een paar frambozen met de vork. Dat geeft mooie rode strepen."
+    },
+    {
+     "deel": "Laagjes",
+     "pic": "glass",
+     "wie": "zelf",
+     "titel": "Eerste laag",
+     "tekst": "Verdeel de helft van de kruimels over de 4 glazen. Schep de helft van de kwark erop. Leg de helft van het fruit erbovenop."
+    },
+    {
+     "deel": "Laagjes",
+     "pic": "glass",
+     "wie": "zelf",
+     "titel": "Tweede laag",
+     "tekst": "Doe nu de rest van de kwark in de glazen. Strooi de rest van de kruimels erover. Eindig met de rest van het fruit."
+    },
+    {
+     "deel": "Laagjes",
+     "pic": "fridge",
+     "wie": "zelf",
+     "titel": "Even koud zetten",
+     "tekst": "Zet de glazen in de koelkast tot het eten klaar is. Zo worden de kruimels een beetje zacht.",
+     "timer": 15
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je toetje is klaar. Kun je alle laagjes zien door het glas?"
     }
    ]
   }
