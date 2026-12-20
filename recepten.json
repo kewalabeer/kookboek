@@ -1350,6 +1350,150 @@
      "tekst": "Je hebt een hele stapel pannenkoeken gebakken. Hoeveel eet jij er?"
     }
    ]
+  },
+  {
+   "id": "poffertjes",
+   "cat": "lekkers",
+   "naam": "Poffertjes",
+   "sub": "6 porties · 1 uur 15 minuten",
+   "pic": "poffplate",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Was je handen met zeep. Doe een schort voor."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Maatbeker met tuit",
+      "Grote kom",
+      "Garde",
+      "Kopje en kommetje",
+      "Theelepel",
+      "Poffertjespan",
+      "Kwastje",
+      "2 vorkjes",
+      "Groot bord",
+      "Zeefje",
+      "Theedoek"
+     ]
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "2 eieren",
+      "500 ml melk",
+      "250 gram bloem",
+      "1 theelepel bakpoeder",
+      "½ theelepel zout"
+     ]
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "egg",
+     "wie": "zelf",
+     "titel": "Eieren en melk",
+     "tekst": "Breek 2 eieren een voor een in het kopje en doe ze in de kom. Giet 500 ml melk erbij. Klop het los met de garde."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "flour",
+     "wie": "zelf",
+     "titel": "Het droge deel",
+     "tekst": "Doe 250 gram bloem, 1 theelepel bakpoeder en ½ theelepel zout erbij. Klop tot het beslag glad is, zonder klontjes."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "clock",
+     "wie": "zelf",
+     "titel": "Laten rusten",
+     "tekst": "Leg de theedoek over de kom. Laat het beslag 30 minuten rusten.",
+     "timer": 30,
+     "tip": "Zet ondertussen de spullen voor het bakken klaar."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "In de maatbeker",
+     "tekst": "Roer het beslag kort door. Giet het in de maatbeker. Met de tuit kun je straks precies in de kuiltjes gieten."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "50 gram boter",
+      "Het beslag in de maatbeker"
+     ]
+    },
+    {
+     "deel": "Bakken",
+     "pic": "butter",
+     "wie": "samen",
+     "titel": "Boter smelten",
+     "tekst": "Doe 50 gram boter in het kommetje. Een volwassene zet het 30 seconden in de magnetron.",
+     "let": "Gesmolten boter is heet. Laat de volwassene het kommetje pakken."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "poff",
+     "wie": "samen",
+     "titel": "Pan heet maken",
+     "tekst": "Zet de poffertjespan op middelhoog vuur. Smeer met het kwastje een beetje boter in elk kuiltje.",
+     "let": "De pan wordt heel heet. Raak hem niet aan."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "poff",
+     "wie": "samen",
+     "titel": "Kuiltjes vullen",
+     "tekst": "Giet beslag in de kuiltjes tot ze bijna vol zijn. Begin bij de kant waar jij staat.",
+     "tip": "Is het te lastig? Laat de volwassene gieten en tel jij de kuiltjes."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "poff",
+     "wie": "samen",
+     "titel": "Omdraaien",
+     "tekst": "Is de bovenkant droog en de onderkant bruin? Draai elk poffertje om met een vorkje. Bak ze nog 1 minuut.",
+     "timer": 1,
+     "knop": "Wekker 1 minuut"
+    },
+    {
+     "deel": "Bakken",
+     "pic": "poffplate",
+     "wie": "samen",
+     "titel": "Het volgende rondje",
+     "tekst": "Schep de poffertjes op het bord. Smeer weer boter in de kuiltjes en vul ze opnieuw. Doe dat tot het beslag op is.",
+     "tip": "De eerste poffertjes lukken vaak niet mooi. Die zijn voor de kok."
+    },
+    {
+     "deel": "Opdienen",
+     "pic": "sugar",
+     "wie": "zelf",
+     "titel": "Boter en poedersuiker",
+     "tekst": "Leg een klein klontje boter op de poffertjes. Doe 2 eetlepels poedersuiker in het zeefje. Tik het boven de poffertjes."
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je hebt echte poffertjes gebakken. Hoeveel prik jij er op je vork?"
+    }
+   ]
   }
  ]
 }
