@@ -1207,6 +1207,149 @@
      "tekst": "Je toetje is klaar. Kun je alle laagjes zien door het glas?"
     }
    ]
+  },
+  {
+   "id": "pannenkoeken",
+   "cat": "avondeten",
+   "naam": "Pannenkoeken",
+   "sub": "12 pannenkoeken · 50 minuten",
+   "pic": "stack",
+   "stappen": [
+    {
+     "deel": "Klaarzetten",
+     "pic": "hands",
+     "wie": "zelf",
+     "titel": "Was je handen",
+     "tekst": "Was je handen met zeep. Doe een schort voor."
+    },
+    {
+     "deel": "Klaarzetten",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Spullen",
+     "items": [
+      "Weegschaal",
+      "Maatbeker",
+      "Grote kom",
+      "Garde",
+      "Kopje",
+      "Soeplepel",
+      "Koekenpan",
+      "Spatel",
+      "Theelepel",
+      "Groot bord"
+     ]
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "400 gram bloem",
+      "Snufje zout",
+      "2 eieren",
+      "800 ml melk"
+     ]
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "flour",
+     "wie": "zelf",
+     "titel": "Bloem in de kom",
+     "tekst": "Doe 400 gram bloem en een snufje zout in de kom. Maak met de lepel een kuiltje in het midden."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "egg",
+     "wie": "zelf",
+     "titel": "Eieren erin",
+     "tekst": "Breek 1 ei in het kopje. Geen stukjes schaal? Doe het in het kuiltje. Doe daarna hetzelfde met het tweede ei."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "De eerste melk",
+     "tekst": "Giet 400 ml melk in het kuiltje. Klop met de garde tot het een dikke, gladde pap is zonder klontjes.",
+     "tip": "Begin in het midden en klop steeds verder naar de rand."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "spoon",
+     "wie": "zelf",
+     "titel": "De rest van de melk",
+     "tekst": "Giet de andere 400 ml melk erbij. Klop nog even goed. Het beslag is nu dun, zoals chocolademelk."
+    },
+    {
+     "deel": "Het beslag",
+     "pic": "clock",
+     "wie": "zelf",
+     "titel": "Laten rusten",
+     "tekst": "Laat het beslag 15 minuten staan. Dan worden de pannenkoeken mooier.",
+     "timer": 15,
+     "tip": "Zet ondertussen de spullen voor het bakken klaar."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "list",
+     "wie": "zelf",
+     "titel": "Zet klaar",
+     "items": [
+      "Boter of olie",
+      "Het beslag",
+      "Groot bord",
+      "Stroop, poedersuiker of jam"
+     ]
+    },
+    {
+     "deel": "Bakken",
+     "pic": "pancake",
+     "wie": "samen",
+     "titel": "Pan heet maken",
+     "tekst": "Doe 1 theelepel boter in de koekenpan. Zet het vuur middelhoog. Wacht tot de boter gesmolten is en zachtjes sist.",
+     "let": "De pan wordt heet. Pak hem alleen aan het handvat."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "pancake",
+     "wie": "samen",
+     "titel": "Beslag in de pan",
+     "tekst": "Roer het beslag even door. Giet 1 soeplepel beslag in het midden van de pan. Draai de pan rond tot de bodem helemaal bedekt is.",
+     "tip": "Is de pan zwaar? Laat de volwassene draaien en giet jij het beslag."
+    },
+    {
+     "deel": "Bakken",
+     "pic": "pancake",
+     "wie": "samen",
+     "titel": "Omdraaien",
+     "tekst": "Is de bovenkant droog en zie je gaatjes? Schuif de spatel eronder en draai de pannenkoek om. Bak hem nog 1 minuut.",
+     "timer": 1,
+     "knop": "Wekker 1 minuut"
+    },
+    {
+     "deel": "Bakken",
+     "pic": "stack",
+     "wie": "samen",
+     "titel": "De volgende",
+     "tekst": "Schuif de pannenkoek op het bord. Doe weer een beetje boter in de pan en bak de volgende. Doe dat tot het beslag op is.",
+     "tip": "De eerste pannenkoek mislukt vaak. Die is voor de kok."
+    },
+    {
+     "deel": "Opdienen",
+     "pic": "stack",
+     "wie": "zelf",
+     "titel": "Wat doe jij erop?",
+     "tekst": "Kies wat je erop wilt: stroop, poedersuiker of jam. Rol je pannenkoek op of snijd hem in stukjes."
+    },
+    {
+     "deel": "Klaar",
+     "pic": "star",
+     "wie": "zelf",
+     "titel": "Klaar",
+     "tekst": "Je hebt een hele stapel pannenkoeken gebakken. Hoeveel eet jij er?"
+    }
+   ]
   }
  ]
 }

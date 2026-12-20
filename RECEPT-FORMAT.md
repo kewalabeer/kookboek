@@ -61,6 +61,6 @@ Ingrediënten zet je niet allemaal vooraf klaar, maar per onderdeel:
 
 ## Beschikbare tekeningen (`pic`)
 
-book, hands, list, flour, butter, egg, ball, fridge, oven, heat, mixer, spoon, tin, press, fork, pear, slice, fill, flower, almond, mitt, clock, look, out, cool, jam, brush, sugar, pie, star, veg, grate, pot, drain, wok, shrimp, soy, noodles, leaf, blend, peas, zuc, proc, roll, cutter, cookie, banana, loaf, crumbs, glass, berry, pasta, roast, bacon, wilt
+book, hands, list, flour, butter, egg, ball, fridge, oven, heat, mixer, spoon, tin, press, fork, pear, slice, fill, flower, almond, mitt, clock, look, out, cool, jam, brush, sugar, pie, star, veg, grate, pot, drain, wok, shrimp, soy, noodles, leaf, blend, peas, zuc, proc, roll, cutter, cookie, banana, loaf, crumbs, glass, berry, pasta, roast, bacon, wilt, pancake, stack
 
 Past er geen enkele tekening, kies dan de tekening die er het dichtst bij komt. Een nieuwe tekening voeg je toe als eenvoudige SVG in het `P`-object in `index.html`, met een viewBox van 120 bij 120 en de kleuren uit `C`. Verhoog daarna de versie van de cache.
