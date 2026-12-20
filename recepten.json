@@ -543,8 +543,8 @@
       "Grootste pan met deksel",
       "Vergiet",
       "Snijplank, scherp mes en tafelmes",
-      "Rasp en knoflookpers",
-      "Staafmixer met maatbeker",
+      "Knoflookpers",
+      "Keukenmachine",
       "Bord en kom",
       "Kopje",
       "Eetlepel en theelepel",
@@ -624,30 +624,31 @@
      "pic": "leaf",
      "wie": "zelf",
      "titel": "Basilicum plukken",
-     "tekst": "Pluk de blaadjes van 30 gram basilicum. Doe ze in de maatbeker. De harde steeltjes mogen weg."
+     "tekst": "Pluk de blaadjes van 30 gram basilicum. Leg ze op een bordje. De harde steeltjes mogen weg."
     },
     {
      "deel": "De pesto",
-     "pic": "grate",
+     "pic": "butter",
      "wie": "zelf",
-     "titel": "Kaas raspen",
-     "tekst": "Rasp 40 gram Parmezaanse kaas op de fijne kant. Doe de kaas in de maatbeker.",
-     "let": "De rasp is scherp. Stop als het stukje kaas klein wordt."
+     "titel": "Kaas in stukjes",
+     "tekst": "Breek of snijd 40 gram Parmezaanse kaas met het tafelmes in kleine stukjes. Doe ze in de bak van de keukenmachine."
     },
     {
      "deel": "De pesto",
-     "pic": "blend",
-     "wie": "zelf",
-     "titel": "Alles in de beker",
-     "tekst": "Doe de amandelen in de maatbeker. Pers 1 teentje knoflook erboven uit. Doe er 6 eetlepels olijfolie en een snufje zout bij."
+     "pic": "proc",
+     "wie": "samen",
+     "titel": "Amandelen en knoflook",
+     "tekst": "Doe de amandelen in de bak. Pers 1 teentje knoflook erboven uit. Doe het deksel erop en maal tot je fijne kruimels hebt.",
+     "let": "Het mes in de bak is heel scherp. Pak de bak alleen aan het handvat."
     },
     {
      "deel": "De pesto",
-     "pic": "blend",
+     "pic": "proc",
      "wie": "samen",
      "titel": "Pesto mixen",
-     "tekst": "Zet de staafmixer onderin de beker. Mix in korte stootjes tot het een groene saus met kleine stukjes is.",
-     "let": "Het mes van de mixer is scherp. Steek de stekker pas in het stopcontact als de mixer in de beker staat."
+     "tekst": "Doe de basilicum, 6 eetlepels olijfolie en een snufje zout in de bak. Doe het deksel erop. Maal tot het een groene saus met kleine stukjes is.",
+     "let": "Haal het deksel er pas af als het mes helemaal stilstaat.",
+     "tip": "Plakt er pesto aan de rand? Zet de machine uit en schraap het met de spatel naar beneden."
     },
     {
      "deel": "De pesto",
@@ -660,9 +661,9 @@
     {
      "deel": "De pesto",
      "pic": "leaf",
-     "wie": "zelf",
+     "wie": "samen",
      "titel": "Spinazie fijnsnijden",
-     "tekst": "Leg de spinazie op de plank. Snijd hem met het tafelmes in heel kleine stukjes. Roer hem door de pesto."
+     "tekst": "Snijd de spinazie met het tafelmes in heel kleine stukjes. Een volwassene haalt het mes uit de bak. Roer dan de spinazie met de spatel door de pesto."
     },
     {
      "deel": "Pasta en groente",
