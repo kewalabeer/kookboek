@@ -244,7 +244,7 @@ function menu(){
 }
 $('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;CAT=t.dataset.cat;page=0;try{localStorage.setItem('cat',CAT)}catch(e){}menu()});
 function load(){
- return fetch('recepten.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+ return fetch('recepten.json?app',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const list=Array.isArray(d.recepten)?d.recepten.filter(r=>r&&r.id&&r.naam&&Array.isArray(r.stappen)&&r.stappen.length):[];
   const miss=list.some(r=>!P[r.pic]||r.stappen.some(s=>!P[s.pic]));
   if(miss){let t=0;try{t=+sessionStorage.getItem('rl')||0}catch(e){}if(Date.now()-t>60000){try{sessionStorage.setItem('rl',Date.now())}catch(e){}fetch('index.html',{cache:'reload'}).finally(()=>location.reload());return}}
@@ -283,7 +283,7 @@ addEventListener('resize',()=>{if(R)fit()});
 function go(d){if(!R)return;const n=cur+d;if(n<0||n>=R.stappen.length)return;cur=n;render(d)}
 $('#prev').onclick=()=>go(-1);
 $('#next').onclick=()=>cur===R.stappen.length-1?home():go(1);
-function home(){if(R)CAT=R.cat||'avondeten';view('menu');R=null;menu();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}}
+function home(){if(R)CAT=R.cat||'avondeten';view('menu');R=null;menu();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}vernieuw()}
 $('#home').onclick=home;
 $('#slot').addEventListener('click',e=>{const li=e.target.closest('li');if(li)li.classList.toggle('ok');const t=e.target.closest('.tbtn');if(t)openTimer(+t.dataset.min*60,R.stappen[cur].titel,true)});
 let sx=null,sy=0;$('#slot').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
@@ -297,7 +297,13 @@ async function keepAwake(){try{if('wakeLock' in navigator&&!wake){wake=await nav
 document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'&&R)keepAwake()});
 
 if(matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches)document.body.classList.add('installed');
-if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+/* Nieuwe app-versie: opnieuw laden zodra er geen recept openstaat en geen wekker loopt. */
+let nieuw=false;
+function vernieuw(){if(nieuw&&!R&&!tick&&!$('#timer').classList.contains('on')){nieuw=false;location.reload()}}
+if('serviceWorker' in navigator){const sw=navigator.serviceWorker,had=!!sw.controller;
+ sw.addEventListener('controllerchange',()=>{if(had){nieuw=true;vernieuw()}});
+ sw.register('sw.js').then(reg=>document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible'){reg.update().catch(()=>{});vernieuw()}})).catch(()=>{});
+}
 
 /* ---------- Kookwekker ---------- */
 let left=0,end=0,tick=null,ac=null,beep=null;
