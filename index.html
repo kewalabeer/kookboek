@@ -79,6 +79,9 @@ svg{display:block}
 .bar{display:flex;align-items:center;gap:.5rem}
 .ibtn{width:44px;height:44px;border-radius:14px;background:var(--bg2);display:grid;place-items:center;flex:none}
 .ibtn svg{width:24px;height:24px}
+.bbtn{height:44px;border-radius:14px;background:var(--apri);color:#2a1700;font-weight:800;font-size:15px;padding:0 14px 0 10px;display:flex;align-items:center;gap:6px;flex:none}
+.bbtn[hidden]{display:none}
+.bbtn svg{width:24px;height:24px}
 .deel{flex:1;font-size:.8rem;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.1}
 .deel b{color:var(--ink)}
 .dots{display:flex;gap:3px}
@@ -116,12 +119,56 @@ svg{display:block}
     <div class="bar">
       <button class="ibtn" id="home" aria-label="Naar het menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
       <div class="deel" id="deel"></div>
+      <button class="bbtn" id="shopb" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2.5l2.3 11h10l2-8H6.5"/><circle cx="9" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg>Boodschappen</button>
       <button class="ibtn" id="clock" aria-label="Kookwekker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/></svg></button>
     </div>
     <div class="dots" id="dots"></div>
     <div id="slot" style="display:grid;min-height:0"></div>
   </div>
   <button class="side" id="next"></button>
+</section>
+
+<style>
+#shop{grid-template-rows:auto minmax(0,1fr);gap:8px;background:var(--bg);font-size:16px}
+.shead{display:flex;align-items:center;gap:10px}
+.shead div{flex:1;line-height:1.15}
+.shead h2{margin:0;font-size:20px;line-height:1.1}
+.shead span{font-size:14px;color:var(--soft)}
+#sreset{height:44px;border-radius:14px;background:var(--bg2);font-weight:700;font-size:15px;padding:0 14px;flex:none}
+#slist{margin:0;padding:0 0 4px;list-style:none;display:grid;gap:8px;overflow-y:auto;overscroll-behavior:contain;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:minmax(64px,1fr)}
+#slist li{display:flex;background:var(--card);color:var(--cink);border-radius:14px;overflow:hidden}
+.sitem{flex:1;display:flex;align-items:center;gap:10px;text-align:left;padding:6px 4px 6px 10px}
+.sitem i{width:28px;height:28px;flex:none;border-radius:8px;border:3px solid #4b5a78;display:grid;place-items:center;color:transparent;font-style:normal;font-weight:800;font-size:20px;line-height:1}
+.sitem b{display:block;font-size:18px;font-weight:800;line-height:1.1}
+.sitem span span{display:block;font-size:14.5px;font-weight:500;line-height:1.2;margin-top:2px;color:#33425f}
+.sitem[aria-checked=true] i{background:#5f7a14;border-color:#5f7a14;color:#fff}
+#slist li.ok{background:#aab4c8}
+.ok .sitem b{text-decoration:line-through}
+.sq{width:52px;flex:none;display:grid;place-items:center}
+.sq b{width:34px;height:34px;border-radius:50%;background:var(--cink);color:var(--card);display:grid;place-items:center;font-size:20px;line-height:1}
+@media (orientation:portrait){#slist{grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(64px,auto)}.sitem b{font-size:20px}.sitem span span{font-size:16px}}
+body.shopping #turn{display:none}
+#foto{z-index:6;background:#0c1426;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:center;font-size:17px}
+#foto figure{margin:0;height:100%;min-height:0;display:grid;place-items:center}
+#foto img{max-width:100%;max-height:100%;min-height:0;object-fit:contain;border-radius:14px;background:#fff}
+#foto h2{margin:0 0 6px;font-size:26px;line-height:1.1}
+#foto p{margin:0 0 10px}
+#foto small{display:block;font-size:12px;color:var(--soft);margin-top:12px}
+#foto a{color:inherit}
+#fclose{min-height:52px;border-radius:14px;background:var(--pear);color:#1f2c00;font-weight:800;font-size:18px;padding:0 28px}
+@media (orientation:portrait){#foto{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,55fr) minmax(0,45fr);align-items:start;padding:16px}}
+</style>
+<section id="shop" class="view" aria-label="Boodschappenlijst">
+  <div class="shead">
+    <button class="ibtn" id="sback" aria-label="Terug naar het recept"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <div><h2>Boodschappen</h2><span id="ssub"></span></div>
+    <button id="sreset">Vinkjes wissen</button>
+  </div>
+  <ul id="slist"></ul>
+</section>
+<section id="foto" class="view" role="dialog" aria-label="Foto van het product">
+  <figure><img id="fimg" alt="" crossorigin="anonymous"><p id="fmis" hidden>De foto kan nu niet laden. Daarvoor is internet nodig.</p></figure>
+  <div><h2 id="fnaam"></h2><p id="fhoe"></p><p id="fzoek"></p><button id="fclose">Sluiten</button><small id="fbron"></small></div>
 </section>
 
 <style>
@@ -221,7 +268,10 @@ P.wilt=S(pan0+`<path d="M22 52c4-10 12-12 18-6 4-10 14-10 18-2 6-8 16-6 18 2 4-4
 
 /* ---------- Recepten ----------
    De recepten staan in recepten.json. Zie RECEPT-FORMAT.md. */
-let RECIPES=[];
+let RECIPES=[],FOTOS={};
+/* 'tijdelijk' vervangt velden van een recept tot en met de datum in 'tm' (jjjj-mm-dd). Daarna geldt vanzelf het gewone recept. */
+const vandaag=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const nu=r=>{if(!r||!r.tijdelijk)return r;const {tijdelijk:t,...b}=r;return vandaag()<=t.tm?{...b,...t}:b};
 
 /* ---------- App ---------- */
 const $=s=>document.querySelector(s);
@@ -245,10 +295,10 @@ function menu(){
 $('#tabs').addEventListener('click',e=>{const t=e.target.closest('.tab');if(!t)return;CAT=t.dataset.cat;page=0;try{localStorage.setItem('cat',CAT)}catch(e){}menu()});
 function load(){
  return fetch('recepten.json?app',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  const list=Array.isArray(d.recepten)?d.recepten.filter(r=>r&&r.id&&r.naam&&Array.isArray(r.stappen)&&r.stappen.length):[];
+  const list=Array.isArray(d.recepten)?d.recepten.map(nu).filter(r=>r&&r.id&&r.naam&&Array.isArray(r.stappen)&&r.stappen.length):[];
   const miss=list.some(r=>!P[r.pic]||r.stappen.some(s=>!P[s.pic]));
   if(miss){let t=0;try{t=+sessionStorage.getItem('rl')||0}catch(e){}if(Date.now()-t>60000){try{sessionStorage.setItem('rl',Date.now())}catch(e){}fetch('index.html',{cache:'reload'}).finally(()=>location.reload());return}}
-  const same=JSON.stringify(list)===JSON.stringify(RECIPES);RECIPES=list;if(!same&&!R)menu();if(!R)fromHash();
+  FOTOS=d.fotos||{};const same=JSON.stringify(list)===JSON.stringify(RECIPES);RECIPES=list;if(!same&&!R)menu();if(!R)fromHash();
  }).catch(()=>{if(!RECIPES.length)$('#cards').innerHTML='<div class="rcard empty">De recepten konden niet laden. Zet wifi aan en open de app opnieuw.</div>'});
 }
 $('#cards').innerHTML='<div class="rcard empty">Recepten laden…</div>';
@@ -258,8 +308,8 @@ $('#cards').addEventListener('click',e=>{const b=e.target.closest('.rcard[data-i
 $('#pp').onclick=()=>{if(page>0){page--;menu()}};
 $('#pnx').onclick=()=>{page++;menu()};
 
-function view(id){['menu','step'].forEach(v=>$('#'+v).classList.toggle('on',v===id))}
-function open(i){R=RECIPES[i];cur=0;$('#dots').innerHTML=R.stappen.map(()=>'<i></i>').join('');view('step');render(1);location.hash=R.id;keepAwake()}
+function view(id){document.body.classList.toggle('shopping',id==='shop');['menu','step','shop'].forEach(v=>$('#'+v).classList.toggle('on',v===id))}
+function open(i,stil){R=RECIPES[i];cur=0;$('#dots').innerHTML=R.stappen.map(()=>'<i></i>').join('');view('step');render(1);if(!stil)location.hash=R.id;$('#shopb').hidden=!R.boodschappen;keepAwake()}
 function render(dir){
  const st=R.stappen[cur],w=WHO[st.wie]||WHO.zelf,n=R.stappen.length;
  $('#slot').innerHTML=`<div class="card${dir<0?' back':''}"><div class="pic"><span class="num">${cur+1}/${n}</span>${P[st.pic]||P.star}</div><div class="txt" id="txt">
@@ -279,8 +329,8 @@ function render(dir){
  fit();
 }
 function fit(){const t=$('#txt');if(!t)return;let f=1;t.style.setProperty('--f',f);while(t.scrollHeight>t.clientHeight+1&&f>.55){f-=.05;t.style.setProperty('--f',f)}}
-addEventListener('resize',()=>{if(R)fit()});
-function go(d){if(!R)return;const n=cur+d;if(n<0||n>=R.stappen.length)return;cur=n;render(d)}
+addEventListener('resize',()=>{if(R&&!inShop())fit()});
+function go(d){if(!R||inShop())return;const n=cur+d;if(n<0||n>=R.stappen.length)return;cur=n;render(d)}
 $('#prev').onclick=()=>go(-1);
 $('#next').onclick=()=>cur===R.stappen.length-1?home():go(1);
 function home(){if(R)CAT=R.cat||'avondeten';view('menu');R=null;menu();try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}vernieuw()}
@@ -289,7 +339,34 @@ $('#slot').addEventListener('click',e=>{const li=e.target.closest('li');if(li)li
 let sx=null,sy=0;$('#slot').addEventListener('touchstart',e=>{sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
 $('#slot').addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(dx<0?1:-1)});
 document.addEventListener('keydown',e=>{if(!R)return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
-function fromHash(){const i=RECIPES.findIndex(r=>r.id===location.hash.slice(1));if(i>=0&&(!R||R.id!==RECIPES[i].id))open(i)}
+function fromHash(){const [id,deel]=location.hash.slice(1).split('/'),i=RECIPES.findIndex(r=>r.id===id);if(i<0)return;
+ if(!R||R.id!==id)open(i,true);
+ if(deel==='lijst'&&R.boodschappen){if(!inShop())openShop()}else if(inShop())closeShop()}
+
+/* ---------- Boodschappenlijst ----------
+   Adres: #recept-id/lijst. Vinkjes blijven op dit toestel bewaard, per versie van het recept. */
+const inShop=()=>document.body.classList.contains('shopping');
+const skey=()=>'lijst:'+R.id+(R.tm?':'+R.tm:'');
+let AAN=new Set();
+function openShop(){try{AAN=new Set(JSON.parse(localStorage.getItem(skey()))||[])}catch(e){AAN=new Set()}
+ view('shop');drawShop();$('#slist').scrollTop=0;
+ try{screen.orientation.lock('any').catch(()=>{})}catch(e){}
+ R.boodschappen.forEach(b=>{const f=FOTOS[b.foto];if(f){const m=new Image();m.crossOrigin='anonymous';m.src=f.url}})}
+function closeShop(){$('#foto').classList.remove('on');view('step');fit();if(document.body.classList.contains('installed'))try{screen.orientation.lock('landscape').catch(()=>{})}catch(e){}}
+function telShop(){const n=R.boodschappen.filter(b=>!AAN.has(b.naam)).length;$('#ssub').textContent=(n?'Nog '+n+' van '+R.boodschappen.length:'Alles is binnen')+' · '+R.sub.split(' · ')[0];$('#sreset').textContent='Vinkjes wissen'}
+function drawShop(){$('#slist').innerHTML=R.boodschappen.map((b,i)=>{const a=AAN.has(b.naam);return `<li class="${a?'ok':''}"><button class="sitem" role="checkbox" aria-checked="${a}" data-i="${i}"><i>✓</i><span><b>${esc(b.naam)}</b><span>${esc(b.hoeveel)}</span></span></button>${FOTOS[b.foto]?`<button class="sq" data-f="${i}" aria-label="Foto van ${esc(b.naam)}"><b>?</b></button>`:''}</li>`}).join('');telShop()}
+function saveShop(){try{localStorage.setItem(skey(),JSON.stringify([...AAN]))}catch(e){}}
+$('#shopb').onclick=()=>{location.hash=R.id+'/lijst'};
+$('#sback').onclick=()=>{location.hash=R.id};
+$('#sreset').onclick=e=>{const b=e.currentTarget;if(!AAN.size)return;if(b.textContent!=='Zeker weten?'){b.textContent='Zeker weten?';return}AAN.clear();saveShop();drawShop()};
+$('#slist').addEventListener('click',e=>{const q=e.target.closest('.sq'),b=e.target.closest('.sitem');
+ if(q)return toonFoto(R.boodschappen[q.dataset.f]);
+ if(b){const n=R.boodschappen[b.dataset.i].naam,a=!AAN.has(n);a?AAN.add(n):AAN.delete(n);b.setAttribute('aria-checked',a);b.parentNode.classList.toggle('ok',a);saveShop();telShop()}});
+function toonFoto(b){const f=FOTOS[b.foto],m=$('#fimg');$('#fmis').hidden=true;m.hidden=false;m.alt=b.naam;m.src=f.url;
+ $('#fnaam').textContent=b.naam;$('#fhoe').textContent=b.hoeveel;$('#fzoek').textContent=b.zoek||'';
+ $('#fbron').innerHTML=`Voorbeeldfoto: ${esc(f.maker)}, ${esc(f.licentie)}, <a href="${esc(f.pagina)}" target="_blank" rel="noopener">Wikimedia Commons</a>`;$('#foto').classList.add('on')}
+$('#fimg').onerror=()=>{$('#fimg').hidden=true;$('#fmis').hidden=false};
+$('#fclose').onclick=()=>$('#foto').classList.remove('on');
 addEventListener('hashchange',fromHash);
 
 $('#fs').onclick=async()=>{try{const d=document.documentElement;await (d.requestFullscreen||d.webkitRequestFullscreen).call(d);await screen.orientation.lock('landscape')}catch(e){}};

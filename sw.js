@@ -1,5 +1,6 @@
 // Kookboek service worker: app offline bewaren, recepten verversen als er internet is.
-const CACHE = 'kookboek-v10';
+const CACHE = 'kookboek-v11';
+const FOTOS = 'kookboek-fotos'; // productfoto's van de boodschappenlijst, blijven bij een update staan
 const SHELL = [
   './',
   'index.html',
@@ -24,7 +25,7 @@ self.addEventListener('activate', e => {
   e.waitUntil(
     caches.keys().then(async keys => {
       const oud = keys.some(k => +(k.match(/^kookboek-v(\d+)$/) || [])[1] < 10);
-      await Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)));
+      await Promise.all(keys.filter(k => k !== CACHE && k !== FOTOS).map(k => caches.delete(k)));
       await self.clients.claim();
       // Niet op navigate wachten: die wacht zelf op het einde van activate.
       if (oud) self.clients.matchAll({ type: 'window' }).then(cs => cs.forEach(ververs));
@@ -34,6 +35,14 @@ self.addEventListener('activate', e => {
 
 // Eerst netwerk, altijd vers gecontroleerd (zodat nieuwe recepten en app-updates samen binnenkomen), anders de bewaarde versie.
 self.addEventListener('fetch', e => {
+  // Productfoto's: eerst de bewaarde versie, anders ophalen en bewaren.
+  if (e.request.method === 'GET' && e.request.url.startsWith('https://upload.wikimedia.org/')) {
+    e.respondWith(caches.open(FOTOS).then(c => c.match(e.request).then(r => r || fetch(e.request).then(res => {
+      if (res.ok) c.put(e.request, res.clone());
+      return res;
+    }))));
+    return;
+  }
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== location.origin) return;
   const url = new URL(e.request.url);
   // De app vraagt sinds v10 om recepten.json?app. Zonder ?app is het een oude app die nog openstaat.

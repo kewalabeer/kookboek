@@ -59,6 +59,18 @@ Ingrediënten zet je niet allemaal vooraf klaar, maar per onderdeel:
 - Noem de hoeveelheid opnieuw in elke stap waarin een ingrediënt erbij gaat: "Doe 100 gram suiker in de kom", niet "Doe de suiker erbij". Zo weet het kind welke suiker of boter bedoeld is als die vaker in het recept zit.
 - Moet iets vroeg uit de koelkast om zacht te worden, zet dat dan in de eerste stap.
 
+## Boodschappenlijst (pilot, nu alleen bij noedels-garnalen)
+
+Heeft een recept het veld `boodschappen`, dan staat er in het recept een knop Boodschappen. De lijst is ook direct te openen via `#recept-id/lijst`, staand of liggend.
+
+- Elke regel: `naam`, `hoeveel`, `foto` (sleutel uit `fotos`, mag weg) en `zoek` (waar het in de winkel ligt en waar je op let).
+- Volgorde: groente en fruit, vis of vlees, houdbaar, olie. Tel ingrediënten die vaker voorkomen bij elkaar op. Maximaal 12 regels past liggend zonder scrollen.
+- `fotos` staat bovenaan in `recepten.json` naast `recepten`: `url` (Wikimedia Commons, 500px), `maker`, `licentie`, `pagina`. Kies foto's zonder winkelmerk, bekijk elke foto zelf en controleer de licentie. Foto's zijn herbruikbaar in andere recepten.
+
+## Tijdelijke versie van een recept
+
+Zet onder een recept `tijdelijk` met `tm` (laatste dag, jjjj-mm-dd) en de velden die tijdelijk anders zijn: `sub`, `stappen`, `boodschappen`. Na die dag toont de app vanzelf weer het gewone recept. Het blok `tijdelijk` mag daarna weg.
+
 ## Beschikbare tekeningen (`pic`)
 
 book, hands, list, flour, butter, egg, ball, fridge, oven, heat, mixer, spoon, tin, press, fork, pear, slice, fill, flower, almond, mitt, clock, look, out, cool, jam, brush, sugar, pie, star, veg, grate, pot, drain, wok, shrimp, soy, noodles, leaf, blend, peas, zuc, proc, roll, cutter, cookie, banana, loaf, crumbs, glass, berry, pasta, roast, bacon, wilt, pancake, stack, poff, poffplate

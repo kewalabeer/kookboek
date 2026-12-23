@@ -519,7 +519,484 @@
      "titel": "Klaar",
      "tekst": "Je hebt een echt wokgerecht gemaakt. Lukt het jou om met stokjes te eten?"
     }
-   ]
+   ],
+   "boodschappen": [
+    {
+     "naam": "Wortel",
+     "hoeveel": "100 gram (1 grote)",
+     "foto": "wortel",
+     "zoek": "Bij de groente. Met of zonder loof."
+    },
+    {
+     "naam": "Courgette",
+     "hoeveel": "100 gram (1 kleine)",
+     "foto": "courgette",
+     "zoek": "Bij de groente."
+    },
+    {
+     "naam": "Bosui",
+     "hoeveel": "4 stuks (1 bosje)",
+     "foto": "bosui",
+     "zoek": "Bij de groente. Heet ook wel lente-ui."
+    },
+    {
+     "naam": "Knoflook",
+     "hoeveel": "2 teentjes (1 bol)",
+     "foto": "knoflook",
+     "zoek": "Bij de uien. Wit of paars maakt niet uit."
+    },
+    {
+     "naam": "Verse gember",
+     "hoeveel": "30 gram (2 duimen groot)",
+     "foto": "gember",
+     "zoek": "Bij de groente, vaak bij de knoflook."
+    },
+    {
+     "naam": "Citroenen",
+     "hoeveel": "2 stuks",
+     "foto": "citroen",
+     "zoek": "Bij het fruit."
+    },
+    {
+     "naam": "Koriander",
+     "hoeveel": "1 bosje, als je wilt",
+     "foto": "koriander",
+     "zoek": "Bij de verse kruiden. Lijkt op platte peterselie."
+    },
+    {
+     "naam": "Garnalen",
+     "hoeveel": "24 grote, gepeld (400 gram)",
+     "foto": "garnalen",
+     "zoek": "Bij de vis of in de vriezer. Rauw zijn ze grijs, gekookt roze."
+    },
+    {
+     "naam": "Ramennoedels",
+     "hoeveel": "400 gram",
+     "foto": "noedels",
+     "zoek": "Bij de Aziatische producten. Gedroogd, in een pak. Tarwenoedels of mie kan ook."
+    },
+    {
+     "naam": "Sojasaus",
+     "hoeveel": "4 eetlepels (60 ml)",
+     "foto": "sojasaus",
+     "zoek": "Bij de Aziatische producten. Zit in een fles. Neem geen zoete ketjap."
+    },
+    {
+     "naam": "Sesamolie",
+     "hoeveel": "2 eetlepels (30 ml)",
+     "foto": "sesamolie",
+     "zoek": "Bij de Aziatische producten of de olie. Zit in een klein flesje."
+    },
+    {
+     "naam": "Zonnebloemolie",
+     "hoeveel": "4 eetlepels (60 ml)",
+     "foto": "zonnebloemolie",
+     "zoek": "Bij de olie."
+    }
+   ],
+   "tijdelijk": {
+    "tm": "2026-12-24",
+    "sub": "8 volwassenen en 5 kinderen · 1 uur 45 minuten",
+    "stappen": [
+     {
+      "deel": "Klaarzetten",
+      "pic": "hands",
+      "wie": "zelf",
+      "titel": "Was je handen",
+      "tekst": "Was je handen met zeep. Doe een schort voor."
+     },
+     {
+      "deel": "Klaarzetten",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Spullen",
+      "items": [
+       "Weegschaal",
+       "Snijplank en scherp mes",
+       "Tafelmes",
+       "Dunschiller",
+       "Rasp en knoflookpers",
+       "Citruspers en kannetje",
+       "Theelepel en eetlepel",
+       "2 grootste pannen met deksel",
+       "Vergiet en vork",
+       "Grootste wok",
+       "Spatel en 2 grote lepels",
+       "2 schalen, 2 borden, 3 kommetjes"
+      ]
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "250 gram wortel",
+       "250 gram courgette",
+       "10 bosuitjes",
+       "5 teentjes knoflook",
+       "75 gram gember (5 duimen groot)",
+       "5 citroenen"
+      ]
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "veg",
+      "wie": "samen",
+      "titel": "Wortel en courgette",
+      "tekst": "Schil de wortels met de dunschiller. Snijd 250 gram wortel en 250 gram courgette in dunne reepjes, zo lang als je pink. Maak er 2 even grote bergjes van.",
+      "let": "Het mes is scherp. Houd je vingers krom en weg van het mes."
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "veg",
+      "wie": "zelf",
+      "titel": "Bosuitjes in ringetjes",
+      "tekst": "Snijd de 10 bosuitjes met het tafelmes in ringetjes. Verdeel het witte deel over kommetje 1 en 2. Doe het groene deel in kommetje 3.",
+      "tip": "Het groene deel strooi je straks over de borden."
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "grate",
+      "wie": "zelf",
+      "titel": "Gember raspen",
+      "tekst": "Schraap het velletje van 75 gram gember met de theelepel. Rasp de gember fijn. Verdeel hem over kommetje 1 en 2.",
+      "let": "De rasp is scherp. Stop als het stukje gember klein wordt."
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "grate",
+      "wie": "zelf",
+      "titel": "Knoflook persen",
+      "tekst": "Haal het velletje van 5 teentjes knoflook. Pers ze in de knoflookpers. Verdeel de knoflook over kommetje 1 en 2."
+     },
+     {
+      "deel": "Groente snijden",
+      "pic": "press",
+      "wie": "samen",
+      "titel": "Citroenen persen",
+      "tekst": "Snijd de citroenen samen doormidden. Pers ze uit. Doe 10 eetlepels sap in het kannetje."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "1 kilo ramennoedels",
+       "Water",
+       "2 eetlepels olie",
+       "2 grote schalen"
+      ]
+     },
+     {
+      "deel": "De noedels",
+      "pic": "pot",
+      "wie": "samen",
+      "titel": "Water aan de kook",
+      "tekst": "Vul de 2 grootste pannen voor twee derde met water. Zet ze samen op het vuur met de deksel erop. Wacht tot het water hard borrelt."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "pot",
+      "wie": "samen",
+      "titel": "Noedels in pan 1",
+      "tekst": "Doe 500 gram noedels in pan 1. Roer ze los met de vork.",
+      "timer": 4,
+      "tip": "Staat er op het pak een andere tijd? Houd die aan.",
+      "let": "Het water en de stoom zijn heet. Houd je arm weg boven de pan."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "drain",
+      "wie": "volw",
+      "titel": "Pan 1 afgieten",
+      "tekst": "Een volwassene giet de noedels af in het vergiet. Spoel ze kort met koud water. Doe ze in schaal 1 en schep er 1 eetlepel olie door.",
+      "tip": "Door de olie plakken de noedels niet aan elkaar."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "pot",
+      "wie": "samen",
+      "titel": "Noedels in pan 2",
+      "tekst": "Doe de andere 500 gram noedels in pan 2. Roer ze los met de vork.",
+      "timer": 4
+     },
+     {
+      "deel": "De noedels",
+      "pic": "drain",
+      "wie": "volw",
+      "titel": "Pan 2 afgieten",
+      "tekst": "Een volwassene giet ook deze noedels af. Spoel ze kort met koud water. Doe ze in schaal 2 en schep er 1 eetlepel olie door."
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "60 grote garnalen, schoongemaakt",
+       "4 eetlepels olie",
+       "2 schone borden"
+      ]
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "wok",
+      "wie": "samen",
+      "titel": "Olie in de wok",
+      "tekst": "Doe 1 eetlepel olie in de wok. Zet het vuur samen hoog. Wacht een halve minuut tot de olie heet is.",
+      "let": "Hete olie kan spetteren. Blijf een armlengte van de wok af."
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "shrimp",
+      "wie": "samen",
+      "titel": "De eerste 15 garnalen",
+      "tekst": "Leg 15 garnalen met de spatel in de wok. Bak ze 3 minuten en draai ze één keer om. Schep ze op bord 1 als ze helemaal roze zijn.",
+      "timer": 3,
+      "tip": "Je bakt 4 keer 15 garnalen. Met te veel tegelijk worden ze niet lekker gebakken."
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "shrimp",
+      "wie": "samen",
+      "titel": "De tweede 15 garnalen",
+      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 1.",
+      "timer": 3,
+      "tip": "Heb je rauwe garnalen gepakt? Was dan eerst je handen."
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "shrimp",
+      "wie": "samen",
+      "titel": "De derde 15 garnalen",
+      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 2.",
+      "timer": 3
+     },
+     {
+      "deel": "Garnalen bakken",
+      "pic": "shrimp",
+      "wie": "samen",
+      "titel": "De laatste 15 garnalen",
+      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 2.",
+      "timer": 3,
+      "tip": "Op elk bord liggen nu 30 garnalen."
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "2 eetlepels olie",
+       "Kommetje 1: bosui, gember, knoflook",
+       "1 bergje wortel en courgette",
+       "Bord 1: 30 garnalen",
+       "5 eetlepels sojasaus",
+       "5 eetlepels citroensap",
+       "2 en een halve eetlepel sesamolie",
+       "Schaal 1: noedels"
+      ]
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "wok",
+      "wie": "samen",
+      "titel": "Bosui, gember en knoflook",
+      "tekst": "Doe 2 eetlepels olie in de wok. Doe kommetje 1 erin. Roer 1 minuut, tot het lekker ruikt.",
+      "timer": 1,
+      "knop": "Wekker 1 minuut",
+      "tip": "Je wokt in 2 rondes, want alles tegelijk past niet in de wok."
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "wok",
+      "wie": "samen",
+      "titel": "Wortel en courgette",
+      "tekst": "Doe 1 bergje wortel en courgette erbij. Roer 3 minuten. Ze zijn klaar als ze een beetje zacht zijn, maar nog knapperig.",
+      "timer": 3
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "soy",
+      "wie": "samen",
+      "titel": "Garnalen en saus",
+      "tekst": "Doe de 30 garnalen van bord 1 in de wok. Doe er 5 eetlepels sojasaus en 5 eetlepels citroensap bij. Roer alles door elkaar."
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "noodles",
+      "wie": "samen",
+      "titel": "Noedels erbij",
+      "tekst": "Doe de noedels uit schaal 1 in de wok. Schep alles om met de 2 grote lepels. Doe dat tot alles goed heet is.",
+      "timer": 4
+     },
+     {
+      "deel": "Wokken, ronde 1",
+      "pic": "soy",
+      "wie": "samen",
+      "titel": "Vuur uit, sesamolie",
+      "tekst": "Zet het vuur uit. Schep 2 en een halve eetlepel sesamolie erdoor. Doe alles terug in schaal 1.",
+      "tip": "Leg een deksel of een groot bord op de schaal. Dan blijft het warm."
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "2 eetlepels olie",
+       "Kommetje 2: bosui, gember, knoflook",
+       "1 bergje wortel en courgette",
+       "Bord 2: 30 garnalen",
+       "5 eetlepels sojasaus",
+       "5 eetlepels citroensap",
+       "2 en een halve eetlepel sesamolie",
+       "Schaal 2: noedels"
+      ]
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "wok",
+      "wie": "samen",
+      "titel": "Bosui, gember en knoflook",
+      "tekst": "Doe 2 eetlepels olie in de wok. Doe kommetje 2 erin. Roer 1 minuut, tot het lekker ruikt.",
+      "timer": 1,
+      "knop": "Wekker 1 minuut"
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "wok",
+      "wie": "samen",
+      "titel": "Wortel en courgette",
+      "tekst": "Doe 1 bergje wortel en courgette erbij. Roer 3 minuten. Ze zijn klaar als ze een beetje zacht zijn, maar nog knapperig.",
+      "timer": 3
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "soy",
+      "wie": "samen",
+      "titel": "Garnalen en saus",
+      "tekst": "Doe de 30 garnalen van bord 2 in de wok. Doe er 5 eetlepels sojasaus en 5 eetlepels citroensap bij. Roer alles door elkaar."
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "noodles",
+      "wie": "samen",
+      "titel": "Noedels erbij",
+      "tekst": "Doe de noedels uit schaal 2 in de wok. Schep alles om met de 2 grote lepels. Doe dat tot alles goed heet is.",
+      "timer": 4
+     },
+     {
+      "deel": "Wokken, ronde 2",
+      "pic": "soy",
+      "wie": "samen",
+      "titel": "Vuur uit, sesamolie",
+      "tekst": "Zet het vuur uit. Schep 2 en een halve eetlepel sesamolie erdoor. Doe alles terug in schaal 2."
+     },
+     {
+      "deel": "Opdienen",
+      "pic": "list",
+      "wie": "zelf",
+      "titel": "Zet klaar",
+      "items": [
+       "Kommetje 3: groene bosui",
+       "12 takjes koriander (als je wilt)",
+       "13 borden"
+      ]
+     },
+     {
+      "deel": "Opdienen",
+      "pic": "noodles",
+      "wie": "zelf",
+      "titel": "Op de borden",
+      "tekst": "Schep de noedels op 13 borden. Geef de kinderen een kleinere portie. Strooi het groene deel van de bosui erover.",
+      "tip": "Lust je koriander? Pluk de blaadjes en strooi ze er ook over."
+     },
+     {
+      "deel": "Klaar",
+      "pic": "star",
+      "wie": "zelf",
+      "titel": "Klaar",
+      "tekst": "Je hebt voor 13 mensen gekookt. Dat doen ze in een restaurant ook zo."
+     }
+    ],
+    "boodschappen": [
+     {
+      "naam": "Wortel",
+      "hoeveel": "250 gram (3 stuks)",
+      "foto": "wortel",
+      "zoek": "Bij de groente. Met of zonder loof."
+     },
+     {
+      "naam": "Courgette",
+      "hoeveel": "250 gram (1 stuk)",
+      "foto": "courgette",
+      "zoek": "Bij de groente."
+     },
+     {
+      "naam": "Bosui",
+      "hoeveel": "10 stuks (2 bosjes)",
+      "foto": "bosui",
+      "zoek": "Bij de groente. Heet ook wel lente-ui."
+     },
+     {
+      "naam": "Knoflook",
+      "hoeveel": "5 teentjes (1 bol)",
+      "foto": "knoflook",
+      "zoek": "Bij de uien. Wit of paars maakt niet uit."
+     },
+     {
+      "naam": "Verse gember",
+      "hoeveel": "75 gram (1 groot stuk)",
+      "foto": "gember",
+      "zoek": "Bij de groente, vaak bij de knoflook."
+     },
+     {
+      "naam": "Citroenen",
+      "hoeveel": "5 stuks",
+      "foto": "citroen",
+      "zoek": "Bij het fruit."
+     },
+     {
+      "naam": "Koriander",
+      "hoeveel": "1 bosje, als je wilt",
+      "foto": "koriander",
+      "zoek": "Bij de verse kruiden. Lijkt op platte peterselie."
+     },
+     {
+      "naam": "Garnalen",
+      "hoeveel": "60 grote, gepeld (1 kilo)",
+      "foto": "garnalen",
+      "zoek": "Bij de vis of in de vriezer. Rauw zijn ze grijs, gekookt roze."
+     },
+     {
+      "naam": "Ramennoedels",
+      "hoeveel": "1 kilo (4 pakken van 250 gram)",
+      "foto": "noedels",
+      "zoek": "Bij de Aziatische producten. Gedroogd, in een pak. Tarwenoedels of mie kan ook."
+     },
+     {
+      "naam": "Sojasaus",
+      "hoeveel": "10 eetlepels (150 ml)",
+      "foto": "sojasaus",
+      "zoek": "Bij de Aziatische producten. Zit in een fles. Neem geen zoete ketjap."
+     },
+     {
+      "naam": "Sesamolie",
+      "hoeveel": "5 eetlepels (75 ml)",
+      "foto": "sesamolie",
+      "zoek": "Bij de Aziatische producten of de olie. Zit in een klein flesje."
+     },
+     {
+      "naam": "Zonnebloemolie",
+      "hoeveel": "10 eetlepels (150 ml)",
+      "foto": "zonnebloemolie",
+      "zoek": "Bij de olie."
+     }
+    ]
+   }
   },
   {
    "id": "pasta-pesto",
@@ -1495,5 +1972,79 @@
     }
    ]
   }
- ]
+ ],
+ "fotos": {
+  "wortel": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/500px-Vegetable-Carrot-Bundle-wStalks.jpg",
+   "maker": "Evan-Amos",
+   "licentie": "publiek domein",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Vegetable-Carrot-Bundle-wStalks.jpg"
+  },
+  "courgette": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Zucchini-Whole.jpg/500px-Zucchini-Whole.jpg",
+   "maker": "Evan-Amos",
+   "licentie": "publiek domein",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Zucchini-Whole.jpg"
+  },
+  "bosui": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Spring_Onion.jpg/500px-Spring_Onion.jpg",
+   "maker": "Donovan Govan",
+   "licentie": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Spring_Onion.jpg"
+  },
+  "knoflook": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Garlic_bulbs_and_cloves.jpg/500px-Garlic_bulbs_and_cloves.jpg",
+   "maker": "Ivar Leidus",
+   "licentie": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Garlic_bulbs_and_cloves.jpg"
+  },
+  "gember": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Ginger_rhizome.jpg/500px-Ginger_rhizome.jpg",
+   "maker": "Mk2010",
+   "licentie": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Ginger_rhizome.jpg"
+  },
+  "citroen": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lemon_-_whole_and_split.jpg/500px-Lemon_-_whole_and_split.jpg",
+   "maker": "Ivar Leidus",
+   "licentie": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Lemon_-_whole_and_split.jpg"
+  },
+  "koriander": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Cilantro-alsterdrache.jpg/500px-Cilantro-alsterdrache.jpg",
+   "maker": "GeoTrinity",
+   "licentie": "publiek domein",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Cilantro-alsterdrache.jpg"
+  },
+  "garnalen": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/NCI_steamed_shrimp.jpg/500px-NCI_steamed_shrimp.jpg",
+   "maker": "Renee Comet, NCI",
+   "licentie": "publiek domein",
+   "pagina": "https://commons.wikimedia.org/wiki/File:NCI_steamed_shrimp.jpg"
+  },
+  "noedels": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Fresh_ramen_noodle_001.jpg/500px-Fresh_ramen_noodle_001.jpg",
+   "maker": "Kropsoq",
+   "licentie": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Fresh_ramen_noodle_001.jpg"
+  },
+  "sojasaus": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Bowl_of_soy_sauce.jpg/500px-Bowl_of_soy_sauce.jpg",
+   "maker": "Bodhi Peace",
+   "licentie": "CC BY-SA 4.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Bowl_of_soy_sauce.jpg"
+  },
+  "sesamolie": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Sesame_oil.jpg/500px-Sesame_oil.jpg",
+   "maker": "Mariko GODA",
+   "licentie": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Sesame_oil.jpg"
+  },
+  "zonnebloemolie": {
+   "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Zonnebloemolie_%28Sunflower_oil%29.jpg/500px-Zonnebloemolie_%28Sunflower_oil%29.jpg",
+   "maker": "Rasbak",
+   "licentie": "CC BY-SA 3.0",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Zonnebloemolie_%28Sunflower_oil%29.jpg"
+  }
+ }
 }
