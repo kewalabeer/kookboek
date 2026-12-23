@@ -596,7 +596,7 @@
    ],
    "tijdelijk": {
     "tm": "2026-12-24",
-    "sub": "8 volwassenen en 5 kinderen · 1 uur 45 minuten",
+    "sub": "8 volwassenen en 5 kinderen · 1 uur 20 minuten",
     "stappen": [
      {
       "deel": "Klaarzetten",
@@ -619,9 +619,9 @@
        "Citruspers en kannetje",
        "Theelepel en eetlepel",
        "2 grootste pannen met deksel",
-       "Vergiet en vork",
-       "Grootste wok",
-       "Spatel en 2 grote lepels",
+       "Vergiet en 2 vorken",
+       "2 woks of grote koekenpannen",
+       "2 spatels en 4 grote lepels",
        "2 schalen, 2 borden, 3 kommetjes"
       ]
      },
@@ -681,12 +681,25 @@
       "deel": "De noedels",
       "pic": "list",
       "wie": "zelf",
+      "titel": "Wie doet wat",
+      "items": [
+       "Tijn: pan 1 en wok 1",
+       "Daan: pan 2 en wok 2",
+       "Tijn: kommetje 1, bord 1, schaal 1",
+       "Daan: kommetje 2, bord 2, schaal 2"
+      ],
+      "tip": "Jullie koken tegelijk. Wacht op elkaar en druk dan samen op Verder."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "list",
+      "wie": "zelf",
       "titel": "Zet klaar",
       "items": [
-       "1 kilo ramennoedels",
-       "Water",
+       "Tijn: 500 gram ramennoedels",
+       "Daan: 500 gram ramennoedels",
        "2 eetlepels olie",
-       "2 grote schalen"
+       "Schaal 1 en schaal 2"
       ]
      },
      {
@@ -694,14 +707,14 @@
       "pic": "pot",
       "wie": "samen",
       "titel": "Water aan de kook",
-      "tekst": "Vul de 2 grootste pannen voor twee derde met water. Zet ze samen op het vuur met de deksel erop. Wacht tot het water hard borrelt."
+      "tekst": "Vul pan 1 en pan 2 voor twee derde met water. Zet ze samen op het vuur met de deksel erop. Wacht tot het water in allebei hard borrelt."
      },
      {
       "deel": "De noedels",
       "pic": "pot",
       "wie": "samen",
-      "titel": "Noedels in pan 1",
-      "tekst": "Doe 500 gram noedels in pan 1. Roer ze los met de vork.",
+      "titel": "Noedels koken",
+      "tekst": "Tijn doet 500 gram noedels in pan 1. Daan doet tegelijk 500 gram noedels in pan 2. Roer ze allebei los met een vork.",
       "timer": 4,
       "tip": "Staat er op het pak een andere tijd? Houd die aan.",
       "let": "Het water en de stoom zijn heet. Houd je arm weg boven de pan."
@@ -710,24 +723,16 @@
       "deel": "De noedels",
       "pic": "drain",
       "wie": "volw",
-      "titel": "Pan 1 afgieten",
-      "tekst": "Een volwassene giet de noedels af in het vergiet. Spoel ze kort met koud water. Doe ze in schaal 1 en schep er 1 eetlepel olie door.",
+      "titel": "Afgieten",
+      "tekst": "Een volwassene giet eerst pan 1 af en dan pan 2. Spoel de noedels kort met koud water. Tijn krijgt ze in schaal 1, Daan in schaal 2."
+     },
+     {
+      "deel": "De noedels",
+      "pic": "noodles",
+      "wie": "zelf",
+      "titel": "Olie erdoor",
+      "tekst": "Tijn en Daan doen allebei 1 eetlepel olie over hun eigen noedels. Schep ze om.",
       "tip": "Door de olie plakken de noedels niet aan elkaar."
-     },
-     {
-      "deel": "De noedels",
-      "pic": "pot",
-      "wie": "samen",
-      "titel": "Noedels in pan 2",
-      "tekst": "Doe de andere 500 gram noedels in pan 2. Roer ze los met de vork.",
-      "timer": 4
-     },
-     {
-      "deel": "De noedels",
-      "pic": "drain",
-      "wie": "volw",
-      "titel": "Pan 2 afgieten",
-      "tekst": "Een volwassene giet ook deze noedels af. Spoel ze kort met koud water. Doe ze in schaal 2 en schep er 1 eetlepel olie door."
      },
      {
       "deel": "Garnalen bakken",
@@ -735,165 +740,95 @@
       "wie": "zelf",
       "titel": "Zet klaar",
       "items": [
-       "60 grote garnalen, schoongemaakt",
+       "Tijn: 30 garnalen en bord 1",
+       "Daan: 30 garnalen en bord 2",
        "4 eetlepels olie",
-       "2 schone borden"
+       "2 spatels"
       ]
      },
      {
       "deel": "Garnalen bakken",
       "pic": "wok",
       "wie": "samen",
-      "titel": "Olie in de wok",
-      "tekst": "Doe 1 eetlepel olie in de wok. Zet het vuur samen hoog. Wacht een halve minuut tot de olie heet is.",
+      "titel": "Olie in de woks",
+      "tekst": "Tijn en Daan doen allebei 1 eetlepel olie in hun eigen wok. Zet het vuur samen hoog. Wacht een halve minuut tot de olie heet is.",
+      "tip": "Bij elke wok staat een volwassene.",
       "let": "Hete olie kan spetteren. Blijf een armlengte van de wok af."
      },
      {
       "deel": "Garnalen bakken",
       "pic": "shrimp",
       "wie": "samen",
-      "titel": "De eerste 15 garnalen",
-      "tekst": "Leg 15 garnalen met de spatel in de wok. Bak ze 3 minuten en draai ze één keer om. Schep ze op bord 1 als ze helemaal roze zijn.",
+      "titel": "Allebei 15 garnalen",
+      "tekst": "Leg allebei 15 garnalen in je eigen wok. Bak ze 3 minuten en draai ze één keer om. Schep ze op je eigen bord als ze helemaal roze zijn.",
       "timer": 3,
-      "tip": "Je bakt 4 keer 15 garnalen. Met te veel tegelijk worden ze niet lekker gebakken."
+      "tip": "Bak er 15 tegelijk. Met alle 30 erin worden ze niet lekker gebakken."
      },
      {
       "deel": "Garnalen bakken",
       "pic": "shrimp",
       "wie": "samen",
-      "titel": "De tweede 15 garnalen",
-      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 1.",
+      "titel": "Nog eens 15 garnalen",
+      "tekst": "Doe allebei weer 1 eetlepel olie in je wok. Bak je andere 15 garnalen tot ze helemaal roze zijn. Schep ze op je eigen bord.",
       "timer": 3,
       "tip": "Heb je rauwe garnalen gepakt? Was dan eerst je handen."
      },
      {
-      "deel": "Garnalen bakken",
-      "pic": "shrimp",
-      "wie": "samen",
-      "titel": "De derde 15 garnalen",
-      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 2.",
-      "timer": 3
-     },
-     {
-      "deel": "Garnalen bakken",
-      "pic": "shrimp",
-      "wie": "samen",
-      "titel": "De laatste 15 garnalen",
-      "tekst": "Doe 1 eetlepel olie in de wok. Bak weer 15 garnalen tot ze helemaal roze zijn. Schep ze op bord 2.",
-      "timer": 3,
-      "tip": "Op elk bord liggen nu 30 garnalen."
-     },
-     {
-      "deel": "Wokken, ronde 1",
+      "deel": "Wokken",
       "pic": "list",
       "wie": "zelf",
-      "titel": "Zet klaar",
+      "titel": "Zet klaar voor ieder",
       "items": [
        "2 eetlepels olie",
-       "Kommetje 1: bosui, gember, knoflook",
+       "Je eigen kommetje",
        "1 bergje wortel en courgette",
-       "Bord 1: 30 garnalen",
+       "Je bord met 30 garnalen",
        "5 eetlepels sojasaus",
        "5 eetlepels citroensap",
        "2 en een halve eetlepel sesamolie",
-       "Schaal 1: noedels"
-      ]
+       "Je schaal met noedels"
+      ],
+      "tip": "Tijn en Daan hebben allebei zo'n rijtje nodig."
      },
      {
-      "deel": "Wokken, ronde 1",
+      "deel": "Wokken",
       "pic": "wok",
       "wie": "samen",
       "titel": "Bosui, gember en knoflook",
-      "tekst": "Doe 2 eetlepels olie in de wok. Doe kommetje 1 erin. Roer 1 minuut, tot het lekker ruikt.",
-      "timer": 1,
-      "knop": "Wekker 1 minuut",
-      "tip": "Je wokt in 2 rondes, want alles tegelijk past niet in de wok."
-     },
-     {
-      "deel": "Wokken, ronde 1",
-      "pic": "wok",
-      "wie": "samen",
-      "titel": "Wortel en courgette",
-      "tekst": "Doe 1 bergje wortel en courgette erbij. Roer 3 minuten. Ze zijn klaar als ze een beetje zacht zijn, maar nog knapperig.",
-      "timer": 3
-     },
-     {
-      "deel": "Wokken, ronde 1",
-      "pic": "soy",
-      "wie": "samen",
-      "titel": "Garnalen en saus",
-      "tekst": "Doe de 30 garnalen van bord 1 in de wok. Doe er 5 eetlepels sojasaus en 5 eetlepels citroensap bij. Roer alles door elkaar."
-     },
-     {
-      "deel": "Wokken, ronde 1",
-      "pic": "noodles",
-      "wie": "samen",
-      "titel": "Noedels erbij",
-      "tekst": "Doe de noedels uit schaal 1 in de wok. Schep alles om met de 2 grote lepels. Doe dat tot alles goed heet is.",
-      "timer": 4
-     },
-     {
-      "deel": "Wokken, ronde 1",
-      "pic": "soy",
-      "wie": "samen",
-      "titel": "Vuur uit, sesamolie",
-      "tekst": "Zet het vuur uit. Schep 2 en een halve eetlepel sesamolie erdoor. Doe alles terug in schaal 1.",
-      "tip": "Leg een deksel of een groot bord op de schaal. Dan blijft het warm."
-     },
-     {
-      "deel": "Wokken, ronde 2",
-      "pic": "list",
-      "wie": "zelf",
-      "titel": "Zet klaar",
-      "items": [
-       "2 eetlepels olie",
-       "Kommetje 2: bosui, gember, knoflook",
-       "1 bergje wortel en courgette",
-       "Bord 2: 30 garnalen",
-       "5 eetlepels sojasaus",
-       "5 eetlepels citroensap",
-       "2 en een halve eetlepel sesamolie",
-       "Schaal 2: noedels"
-      ]
-     },
-     {
-      "deel": "Wokken, ronde 2",
-      "pic": "wok",
-      "wie": "samen",
-      "titel": "Bosui, gember en knoflook",
-      "tekst": "Doe 2 eetlepels olie in de wok. Doe kommetje 2 erin. Roer 1 minuut, tot het lekker ruikt.",
+      "tekst": "Doe allebei 2 eetlepels olie in je wok. Tijn doet kommetje 1 erin, Daan kommetje 2. Roer 1 minuut, tot het lekker ruikt.",
       "timer": 1,
       "knop": "Wekker 1 minuut"
      },
      {
-      "deel": "Wokken, ronde 2",
+      "deel": "Wokken",
       "pic": "wok",
       "wie": "samen",
       "titel": "Wortel en courgette",
-      "tekst": "Doe 1 bergje wortel en courgette erbij. Roer 3 minuten. Ze zijn klaar als ze een beetje zacht zijn, maar nog knapperig.",
+      "tekst": "Doe allebei 1 bergje wortel en courgette erbij. Roer 3 minuten. Ze zijn klaar als ze een beetje zacht zijn, maar nog knapperig.",
       "timer": 3
      },
      {
-      "deel": "Wokken, ronde 2",
+      "deel": "Wokken",
       "pic": "soy",
       "wie": "samen",
       "titel": "Garnalen en saus",
-      "tekst": "Doe de 30 garnalen van bord 2 in de wok. Doe er 5 eetlepels sojasaus en 5 eetlepels citroensap bij. Roer alles door elkaar."
+      "tekst": "Doe allebei je 30 garnalen in je wok. Doe er ieder 5 eetlepels sojasaus en 5 eetlepels citroensap bij. Roer alles door elkaar."
      },
      {
-      "deel": "Wokken, ronde 2",
+      "deel": "Wokken",
       "pic": "noodles",
       "wie": "samen",
       "titel": "Noedels erbij",
-      "tekst": "Doe de noedels uit schaal 2 in de wok. Schep alles om met de 2 grote lepels. Doe dat tot alles goed heet is.",
+      "tekst": "Tijn doet schaal 1 in zijn wok, Daan schaal 2. Schep alles om met 2 grote lepels. Doe dat tot alles goed heet is.",
       "timer": 4
      },
      {
-      "deel": "Wokken, ronde 2",
+      "deel": "Wokken",
       "pic": "soy",
       "wie": "samen",
       "titel": "Vuur uit, sesamolie",
-      "tekst": "Zet het vuur uit. Schep 2 en een halve eetlepel sesamolie erdoor. Doe alles terug in schaal 2."
+      "tekst": "Zet allebei het vuur uit. Schep ieder 2 en een halve eetlepel sesamolie door je wok.",
+      "tip": "Sesamolie gaat er pas op het eind in. Dan proef je hem het best."
      },
      {
       "deel": "Opdienen",
@@ -919,7 +854,7 @@
       "pic": "star",
       "wie": "zelf",
       "titel": "Klaar",
-      "tekst": "Je hebt voor 13 mensen gekookt. Dat doen ze in een restaurant ook zo."
+      "tekst": "Tijn en Daan, jullie hebben voor 13 mensen gekookt. Dat doen ze in een restaurant ook zo."
      }
     ],
     "boodschappen": [
